@@ -1,0 +1,40 @@
+# Reel diario de MUBA: lineamientos editoriales
+
+## Objetivo
+Conseguir conversaciones de venta con dueños y directores de residencias geriátricas de CABA y el AMBA para MUBA GCS (Gestión de Centros de Salud). La métrica que importa son los comentarios con la palabra clave, los mensajes directos y los envíos, no las vistas.
+
+## Reglas que no se negocian
+1. MUBA GCS está en desarrollo. Nunca le atribuyas funciones, resultados, clientes, precios ni fechas de lanzamiento. Lo único que se puede decir es que se está construyendo junto a dueños de residencias y que se buscan las primeras diez.
+2. Cada número, fecha y norma va con fuente verificada y fecha en pantalla. Si es un cálculo propio, se dice "Cálculo de MUBA sobre..." y se cita el dato de base.
+3. Nunca critiques ni nombres para mal a una residencia, a un competidor, a PAMI/INSSJP, a obras sociales, a prepagas ni a organismos de control. El tono con el dueño es de par, nunca de reto ni de miedo.
+4. Nada de consejo médico, nada sobre residentes concretos, nada de casos policiales o de maltrato.
+5. Estilo: español rioplatense, sin raya larga, sin punto medio, "la Argentina" con artículo, frases con nexos explícitos, sin oraciones cortadas ni lugares comunes de IA. No mencionar OLEGISAR ni GPS.
+
+## Rotación semanal de ángulos (hora de la Argentina)
+- Lunes, miércoles y viernes: DUEÑOS, plata y operación. Cuánto cuesta algo que hoy se hace a mano (cama vacía, días que tarda un ingreso, horas de planillas, cobros que se atrasan, rotación de personal). Cierre con palabra clave para comentar.
+- Martes y jueves: DUEÑOS, norma e inspección. Qué pide la normativa o la fiscalización y cuánto de eso es papel (legajos, evoluciones, protocolos, habilitación, dotación). Cierre con pregunta que el dueño pueda contestar.
+- Sábado: SECTOR. Un dato del envejecimiento o del mercado que un dueño compartiría con colegas (demografía, precios, oferta de plazas).
+- Domingo: FAMILIAS. Un dato útil para quien busca residencia, que da alcance y que los dueños también comparten.
+
+## Estructura que rinde
+- Gancho: un número grande y concreto en el primer fotograma, con una bajada de una línea que nombre al que mira ("en una residencia porteña", "si dirigís una residencia"). Tiene que leerse en menos de tres segundos.
+- Dos o tres pantallas de dato que escalan (día, mes, año; o punto, parte, total).
+- Una pregunta directa al dueño.
+- Una frase de giro que conecte el dato con el trabajo manual, sin prometer nada del producto.
+- En días de DUEÑOS, una pantalla de "Estamos construyendo MUBA GCS junto a dueños de residencias" (no todos los días con el mismo texto) y cierre con palabra clave: "Comentá CAMAS y te escribimos" o la palabra que corresponda al tema (LEGAJOS, COBROS, INGRESOS, GUARDIAS).
+- Duración de 20 a 32 segundos. Un solo tema por reel.
+
+## Temas ya publicados o producidos (no repetir el mismo dato)
+- En CABA hay más personas mayores que chicos (INDEC, Censo 2022).
+- El cuidado ocurre en las casas y le toca a la familia.
+- $2.000.000 a $3.500.000 cuesta una residencia estándar en CABA.
+- 1 de cada 6 geriátricos tiene convenio con PAMI.
+- ¿Cuántas camas libres tiene su residencia ahora mismo?
+- Ingresa un nuevo residente, ¿está todo preparado?
+- 39 puntos revisa la Ciudad al fiscalizar, 21 se comprueban en papel.
+- Una cama vacía deja de facturar $66.000 por día (2/12/2026).
+Sumá a esta lista el tema de cada día al final de la corrida.
+
+## Copys
+- Instagram: 70 a 130 palabras. Primera línea igual de fuerte que el gancho. Fuente con fecha. Llamado a comentar la palabra clave o a mandarlo a un colega. 4 o 5 hashtags (#geriatricos #residenciasgeriatricas #adultosmayores más los del tema).
+- LinkedIn: 120 a 200 palabras, tono de par a par entre gente del sector, con la lectura de gestión del dato y una pregunta abierta al final. Fuente con fecha. 3 o 4 hashtags. LinkedIn se publica solo lunes, miércoles y viernes.
