@@ -38,3 +38,10 @@ Sumá a esta lista el tema de cada día al final de la corrida.
 ## Copys
 - Instagram: 70 a 130 palabras. Primera línea igual de fuerte que el gancho. Fuente con fecha. Llamado a comentar la palabra clave o a mandarlo a un colega. 4 o 5 hashtags (#geriatricos #residenciasgeriatricas #adultosmayores más los del tema).
 - LinkedIn: 120 a 200 palabras, tono de par a par entre gente del sector, con la lectura de gestión del dato y una pregunta abierta al final. Fuente con fecha. 3 o 4 hashtags. LinkedIn se publica solo lunes, miércoles y viernes.
+
+## Diferenciación frente a la competencia
+El software para geriátricos suele comunicar listas de funciones, capturas de pantalla y fotos de banco de imágenes de personas mayores sonriendo. MUBA no hace nada de eso. Cada reel tiene que cumplir estas tres cosas:
+- Trae un número que el dueño no tenía calculado sobre su propio negocio (plata, días, horas, puntos de inspección), con la cuenta a la vista y la fuente con fecha.
+- Habla de la operación del dueño y no del producto. El producto aparece una sola vez, como invitación a construirlo juntos, que es algo que un competidor con producto cerrado no puede ofrecer.
+- Pide una acción concreta y chica (comentar una palabra, contestar una pregunta, mandarlo a un colega), nunca "conocé más" ni "pedí una demo".
+Para alcance, el gancho nombra al que mira y a su zona ("en una residencia porteña", "si dirigís una residencia en el conurbano"), y el dato tiene que poder contarse de memoria a un colega.
