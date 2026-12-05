@@ -10,6 +10,9 @@ Conseguir conversaciones de venta con dueños y directores de residencias geriá
 4. Nada de consejo médico, nada sobre residentes concretos, nada de casos policiales o de maltrato.
 5. Estilo: español rioplatense, sin raya larga, sin punto medio, "la Argentina" con artículo, frases con nexos explícitos, sin oraciones cortadas ni lugares comunes de IA. No mencionar OLEGISAR ni GPS.
 
+## Siempre piezas nuevas
+Cada reel se produce desde cero el día que se publica, con un dato y un guion nuevos. Nunca se vuelve a publicar un video ya hecho, ni el de reels/ ni los producidos antes de esta tarea, y tampoco se rehace un tema de la lista de ya publicados con otro texto. Si el dato del día coincide con uno de la lista, se elige otro.
+
 ## Rotación semanal de ángulos (hora de la Argentina)
 - Lunes, miércoles y viernes: DUEÑOS, plata y operación. Cuánto cuesta algo que hoy se hace a mano (cama vacía, días que tarda un ingreso, horas de planillas, cobros que se atrasan, rotación de personal). Cierre con palabra clave para comentar.
 - Martes y jueves: DUEÑOS, norma e inspección. Qué pide la normativa o la fiscalización y cuánto de eso es papel (legajos, evoluciones, protocolos, habilitación, dotación). Cierre con pregunta que el dueño pueda contestar.
@@ -32,7 +35,7 @@ Conseguir conversaciones de venta con dueños y directores de residencias geriá
 - ¿Cuántas camas libres tiene su residencia ahora mismo?
 - Ingresa un nuevo residente, ¿está todo preparado?
 - 39 puntos revisa la Ciudad al fiscalizar, 21 se comprueban en papel.
-- Una cama vacía deja de facturar $66.000 por día (2/12/2026).
+- Una cama vacía deja de facturar $66.000 por día (publicado en Instagram y en LinkedIn, 5/12/2026).
 Sumá a esta lista el tema de cada día al final de la corrida.
 
 ## Copys
