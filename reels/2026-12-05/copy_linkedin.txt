@@ -1,0 +1,11 @@
+Una cama vacía en una residencia geriátrica de la Ciudad de Buenos Aires deja de facturar más de $66.000 por día. En un mes son $2.000.000 y en un año más de $24.000.000, por una sola cama.
+
+El número sale de una cuenta simple sobre el piso de lo que hoy cobra una residencia estándar en CABA, y sirve para mirar la ocupación como lo que es, la variable que más pesa en la economía de una residencia. Sin embargo, en muchas instituciones la respuesta a "¿cuántas camas libres tenemos hoy?" todavía depende de un cuaderno, de una planilla o de un grupo de WhatsApp, y cada día que una consulta de ingreso espera esa respuesta es un día que la cama sigue sin facturar.
+
+En MUBA estamos construyendo GCS, un sistema de gestión para residencias geriátricas, y lo estamos diseñando junto a quienes las dirigen. Buscamos las primeras diez residencias para trabajar con ellas en esta etapa.
+
+Si dirigís una residencia, ¿cómo llevan hoy el control de camas y de ingresos? Nos interesa leerlo en los comentarios o por mensaje.
+
+Cálculo de MUBA sobre el piso de $2.000.000 mensuales de una residencia estándar en CABA, según Portal Geriátrico (precios actualizados al 2 de diciembre de 2026).
+
+#Geriatricos #ResidenciasGeriatricas #GestionEnSalud #AdultosMayores

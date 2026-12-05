@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-05_cama-vacia",
+  "filename": "MUBA_reel_2026-12-05_cama_vacia",
+  "angulo": "dueños",
+  "source": "Cálculo de MUBA sobre el piso de $2.000.000 mensuales que cobra una residencia estándar en CABA. Fuente: Portal Geriátrico, precios actualizados al 2 de diciembre de 2026.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Una cama vacía en una residencia porteña",
+      "num": "$66.000",
+      "cap": "deja de facturar <b>por día</b>.",
+      "hold": 2.6
+    },
+    {
+      "type": "data",
+      "kick": "Una cama vacía en una residencia porteña",
+      "num": "$2.000.000",
+      "cap": "en <b>un mes</b>.",
+      "hold": 1.9
+    },
+    {
+      "type": "data",
+      "kick": "Una cama vacía en una residencia porteña",
+      "num": "$24.000.000",
+      "cap": "en <b>un año</b>. Por una sola cama.",
+      "hold": 2.6
+    },
+    {
+      "type": "statement",
+      "html": "¿Cuántas camas libres tiene tu residencia <span class=\"acc\">ahora mismo</span>?",
+      "hold": 3.0
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Si para responder tuviste que revisar un cuaderno, una planilla o el grupo de WhatsApp,</span> <span class=\"acc\">esa demora también cuesta</span>.",
+      "hold": 4.6
+    },
+    {
+      "type": "statement",
+      "kick": "Gestión de residencias geriátricas, en desarrollo",
+      "html": "Estamos construyendo MUBA GCS <span class=\"acc\">junto a dueños de residencias</span>. <span class=\"dim\">Buscamos las primeras diez.</span>",
+      "hold": 4.4
+    },
+    {
+      "type": "end",
+      "s": "Comentá CAMAS y te escribimos."
+    }
+  ]
+}
