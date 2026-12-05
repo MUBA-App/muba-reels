@@ -13,11 +13,12 @@ Conseguir conversaciones de venta con dueños y directores de residencias geriá
 ## Siempre piezas nuevas
 Cada reel se produce desde cero el día que se publica, con un dato y un guion nuevos. Nunca se vuelve a publicar un video ya hecho, ni el de reels/ ni los producidos antes de esta tarea, y tampoco se rehace un tema de la lista de ya publicados con otro texto. Si el dato del día coincide con uno de la lista, se elige otro.
 
-## Rotación semanal de ángulos (hora de la Argentina)
-- Lunes, miércoles y viernes: DUEÑOS, plata y operación. Cuánto cuesta algo que hoy se hace a mano (cama vacía, días que tarda un ingreso, horas de planillas, cobros que se atrasan, rotación de personal). Cierre con palabra clave para comentar.
-- Martes y jueves: DUEÑOS, norma e inspección. Qué pide la normativa o la fiscalización y cuánto de eso es papel (legajos, evoluciones, protocolos, habilitación, dotación). Cierre con pregunta que el dueño pueda contestar.
-- Sábado: SECTOR. Un dato del envejecimiento o del mercado que un dueño compartiría con colegas (demografía, precios, oferta de plazas).
-- Domingo: FAMILIAS. Un dato útil para quien busca residencia, que da alcance y que los dueños también comparten.
+## Tres reels por día en Instagram y uno en LinkedIn (hora de la Argentina)
+Cada día salen tres reels distintos en Instagram, cada uno con su dato, su guion y su copy, y uno solo de ellos va también a LinkedIn.
+- 08:30, DUEÑOS. Lunes, miércoles y viernes sobre plata y operación (cuánto cuesta algo que hoy se hace a mano: días que tarda un ingreso, horas de planillas, cobros que se atrasan, rotación de personal). Martes y jueves sobre norma e inspección (qué pide la normativa o la fiscalización y cuánto de eso es papel: legajos, evoluciones, protocolos, habilitación, dotación). Sábado y domingo sobre el día a día de la gestión (guardias, turnos, comunicación con las familias). Cierre con palabra clave para comentar o con una pregunta que el dueño pueda contestar. Este es el reel que también se publica en LinkedIn, todos los días.
+- 13:00, SECTOR. Un dato del envejecimiento o del mercado que un dueño compartiría con colegas (demografía, precios, oferta de plazas, empleo del sector). Cierre con invitación a mandarlo a un colega.
+- 19:30, FAMILIAS. Un dato útil para quien busca o acompaña a alguien en una residencia, que da alcance y que los dueños también comparten. Sin pantalla de producto o con una mención mínima.
+Los tres reels del día no pueden compartir dato ni gancho, y conviene que no empiecen los tres con el mismo tipo de número (plata, porcentaje, cantidad). Si para alguna franja no aparece un dato nuevo que se pueda verificar, esa franja no se publica ese día, porque es preferible publicar dos reels firmes a tres con uno flojo.
 
 ## Estructura que rinde
 - Gancho: un número grande y concreto en el primer fotograma, con una bajada de una línea que nombre al que mira ("en una residencia porteña", "si dirigís una residencia"). Tiene que leerse en menos de tres segundos.
@@ -41,7 +42,7 @@ Sumá a esta lista el tema de cada día al final de la corrida.
 
 ## Copys
 - Instagram: 70 a 130 palabras. Primera línea igual de fuerte que el gancho. Fuente con fecha. Llamado a comentar la palabra clave o a mandarlo a un colega. 4 o 5 hashtags (#geriatricos #residenciasgeriatricas #adultosmayores más los del tema).
-- LinkedIn: 120 a 200 palabras, tono de par a par entre gente del sector, con la lectura de gestión del dato y una pregunta abierta al final. Fuente con fecha. 3 o 4 hashtags. LinkedIn se publica solo lunes, miércoles y viernes.
+- LinkedIn: 120 a 200 palabras, tono de par a par entre gente del sector, con la lectura de gestión del dato y una pregunta abierta al final. Fuente con fecha. 3 o 4 hashtags. LinkedIn se publica una vez por día, con el reel de las 08:30.
 
 ## Diferenciación frente a la competencia
 El software para geriátricos suele comunicar listas de funciones, capturas de pantalla y fotos de banco de imágenes de personas mayores sonriendo. MUBA no hace nada de eso. Cada reel tiene que cumplir estas tres cosas:
