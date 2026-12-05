@@ -1,0 +1,15 @@
+{
+  "slug": "2026-12-05_ocho-millones-2040",
+  "filename": "MUBA_reel_2026-12-05_ocho_millones_2040",
+  "angulo": "sector",
+  "source": "Fuente: INDEC, estimaciones y proyecciones nacionales de población 2022-2040 con base en el Censo 2022, publicadas en octubre de 2025.",
+  "slides": [
+    {"type": "data", "kick": "Si dirigís una residencia geriátrica, mirá el 2040", "num": "8 millones", "cap": "de argentinos van a tener <b>65 años o más</b>.", "hold": 2.8},
+    {"type": "data", "kick": "Personas de 65 años o más en la Argentina", "num": "12%", "cap": "de la población <b>en 2022</b>.", "hold": 2.0},
+    {"type": "data", "kick": "Personas de 65 años o más en la Argentina", "num": "16,4%", "cap": "<b>en 2040</b>. Casi uno de cada seis habitantes.", "hold": 2.8},
+    {"type": "statement", "html": "Todas esas personas ya nacieron y <span class=\"acc\">hoy tienen 51 años o más</span>.", "hold": 3.4},
+    {"type": "statement", "html": "¿Tu residencia podría recibir más residentes <span class=\"acc\">sin sumar más planillas</span>?", "hold": 3.6},
+    {"type": "statement", "kick": "Gestión de residencias geriátricas, en desarrollo", "html": "En MUBA estamos diseñando GCS <span class=\"acc\">con los dueños que quieren llegar preparados</span>. <span class=\"dim\">Buscamos las primeras diez residencias.</span>", "hold": 4.4},
+    {"type": "end", "s": "Mandáselo a un colega del sector."}
+  ]
+}

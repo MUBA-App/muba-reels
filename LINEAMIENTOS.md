@@ -36,6 +36,7 @@ Cada reel se produce desde cero el día que se publica, con un dato y un guion n
 - Ingresa un nuevo residente, ¿está todo preparado?
 - 39 puntos revisa la Ciudad al fiscalizar, 21 se comprueban en papel.
 - Una cama vacía deja de facturar $66.000 por día (publicado en Instagram y en LinkedIn, 5/12/2026).
+- 8 millones de argentinos tendrán 65 años o más en 2040, del 12% al 16,4% (INDEC, proyecciones 2022-2040; publicado en Instagram, 5/12/2026).
 Sumá a esta lista el tema de cada día al final de la corrida.
 
 ## Copys
