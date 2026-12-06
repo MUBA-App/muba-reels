@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-06_uno-coma-siete",
+  "filename": "MUBA_reel_2026-12-06_viven_en_institucion",
+  "angulo": "sector",
+  "source": "Fuente: Fundación Tejido Urbano, informe sobre la situación habitacional de adultos mayores (octubre de 2025), con datos de los Censos 2010 y 2022 del INDEC. La relación de 14 a 1 es un cálculo de MUBA sobre esas cifras.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si trabajás en una residencia geriátrica",
+      "num": "1,7%",
+      "cap": "de las personas mayores de la Argentina vive en <b>una vivienda colectiva</b>, como una residencia.",
+      "hold": 3.2
+    },
+    {
+      "type": "data",
+      "kick": "Son, según el Censo 2022",
+      "num": "90.634",
+      "cap": "personas, y <b>el 84%</b> está en hogares de ancianos.",
+      "hold": 3.0
+    },
+    {
+      "type": "data",
+      "kick": "En el mismo censo, mayores de 65 que viven solos",
+      "num": "1.261.800",
+      "cap": "hogares, <b>un 50% más</b> que en 2010.",
+      "hold": 3.2
+    },
+    {
+      "type": "statement",
+      "html": "Por cada persona mayor que vive en una vivienda colectiva hay <span class=\"acc\">casi 14 que viven solas</span>.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "¿Cuántas de esas familias saben que <span class=\"acc\">tu residencia existe</span>?",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "kick": "Gestión de residencias geriátricas, en desarrollo",
+      "html": "En MUBA estamos diseñando GCS <span class=\"acc\">junto a dueños de residencias</span>. <span class=\"dim\">Buscamos las primeras diez.</span>",
+      "hold": 3.8
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a un colega del sector."
+    }
+  ]
+}

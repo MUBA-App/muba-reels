@@ -43,6 +43,7 @@ Los tres reels del día no pueden compartir dato ni gancho, y conviene que no em
 - 13 derechos le reconoce la Ley 5670 a quien vive en una residencia de la Ciudad, y registro de acceso público y gratuito (artículos 5 y 8; publicado en Instagram, 6/12/2026).
 - 30 días como máximo entre evoluciones médicas, 12 por residente por año y 360 en una residencia de 30 plazas (Ley 5670, artículo 32, texto según Ley 6645; publicado en Instagram y en Facebook, 6/12/2026).
 - 10.950 registros de medicación por año en una residencia de 30 plazas, 30 por día y 1.560 controles de presión (Ley 5670, artículo 30, texto según Ley 6645; publicado en Instagram y en Facebook, 6/12/2026).
+- 1,7% de las personas mayores vive en viviendas colectivas (90.634, el 84% en hogares de ancianos) y 1.261.800 hogares de mayores de 65 que viven solos (Tejido Urbano sobre Censos 2010 y 2022; publicado en Instagram y en Facebook, 6/12/2026).
 Sumá a esta lista el tema de cada día al final de la corrida.
 
 ## Copys
