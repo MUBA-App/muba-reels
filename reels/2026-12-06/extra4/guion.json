@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-06_esperanza-75",
+  "filename": "MUBA_reel_2026-12-06_esperanza_de_vida_75",
+  "angulo": "sector",
+  "theme": "claro",
+  "source": "Fuente: INDEC, Dosier estadístico de personas mayores (octubre de 2026), con datos de sus tablas de mortalidad de 2019.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si trabajás con personas mayores",
+      "num": "12,4 años",
+      "cap": "tiene por delante, en promedio, <b>una mujer que cumple 75</b> en la Argentina.",
+      "hold": 3.6
+    },
+    {
+      "type": "data",
+      "kick": "Para un varón de 75",
+      "num": "9,9 años",
+      "cap": "de esperanza de vida, <b>según el INDEC</b>.",
+      "hold": 2.6
+    },
+    {
+      "type": "data",
+      "kick": "Esperanza de vida al nacer de las mujeres",
+      "num": "80,2 años",
+      "cap": "en 2019. <b>En 1880 era de 33,3</b>.",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "html": "¿Tu residencia está organizada para <span class=\"acc\">acompañar a una persona durante diez años</span>?",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "kick": "Gestión de residencias geriátricas, en desarrollo",
+      "html": "En MUBA estamos construyendo GCS <span class=\"acc\">con los dueños que piensan a largo plazo</span>. <span class=\"dim\">Buscamos las primeras diez residencias.</span>",
+      "hold": 4.2
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a un colega del sector."
+    }
+  ]
+}

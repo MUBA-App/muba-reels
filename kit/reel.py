@@ -39,8 +39,22 @@ body{{font-family:'MubaD',sans-serif;color:{WHITE};-webkit-font-smoothing:antial
 .end .s{{font-size:46px;color:{ACC};margin-top:16px;letter-spacing:-0.01em;line-height:1.25}}
 .end .u{{font-family:'MubaT',sans-serif;font-size:36px;color:{MUTED};margin-top:44px}}
 """
+# Estilo claro: fondo marfil, texto oscuro, verde profundo y barra turquesa a la izquierda. Se elige con "theme": "claro" en el guion.
+INK,ACC2,MUTED2,PAPER="#0B1619","#0A7F6C","#586868","#F3F5F1"
+CSS+=f"""
+body.claro,body.claro .frame{{background:{PAPER};color:{INK}}}
+.claro .glow{{background:radial-gradient(circle,rgba(94,245,222,0.42) 0%,rgba(94,245,222,0) 64%)}}
+.claro .glow2{{background:radial-gradient(circle,rgba(10,127,108,0.12) 0%,rgba(10,127,108,0) 66%)}}
+.claro .num,.claro .acc,.claro .end .s{{color:{ACC2}}}
+.claro .dim,.claro .kick,.claro .src,.claro .end .u{{color:{MUTED2}}}
+.claro .src,.claro .it{{border-top-color:rgba(11,22,25,0.14)}}
+.claro .it .dot{{background:{ACC2}}}
+.claro .mid{{border-left:12px solid {ACC};padding-left:46px;flex:none;margin:auto 0}}
+.claro .top{{margin-bottom:0}}
+"""
+THEME="oscuro"
 TOP=f'<div class="top"><img src="{LOGO}"><span>MUBA</span></div>'
-def page(inner): return f'<!doctype html><html lang="es"><head><meta charset="utf-8"><style>{CSS}</style></head><body><div class="frame"><div class="glow"></div><div class="glow2"></div><div class="stage">{inner}</div></div></body></html>'
+def page(inner): return f'<!doctype html><html lang="es"><head><meta charset="utf-8"><style>{CSS}</style></head><body class="{THEME}"><div class="frame"><div class="glow"></div><div class="glow2"></div><div class="stage">{inner}</div></div></body></html>'
 def numfs(num):
     n=len(re.sub(r"<[^>]+>","",num)); return 208 if n<=7 else 176 if n<=9 else 150 if n<=10 else 134 if n<=11 else 118
 def build(G):
@@ -107,7 +121,7 @@ def render(G,seq,out):
         nm,h,tr=seq[i][0],seq[i][2],seq[i][3]; o=f"[x{i}]"
         filt.append(f"{prev}[{i}:v]xfade=transition=fade:duration={tr}:offset={acc-tr:.3f}{o}"); st[nm]=acc-tr; acc=acc+h-tr; prev=o
     TOTAL=acc
-    filt.append(f"{prev}fade=t=out:st={TOTAL-0.7:.3f}:d=0.7:c=black,format=yuv420p[v]")
+    filt.append(f"{prev}fade=t=out:st={TOTAL-0.7:.3f}:d=0.7:c={"0xF3F5F1" if THEME=="claro" else "black"},format=yuv420p[v]")
     mudo=out+"/mudo.mp4"
     cmd+=["-filter_complex",";".join(filt),"-map","[v]","-r",str(FPS),"-c:v","libx264","-crf","18","-preset","veryfast","-pix_fmt","yuv420p","-movflags","+faststart",mudo]
     assert subprocess.run(cmd).returncode==0
@@ -128,7 +142,9 @@ def render(G,seq,out):
     print("FINAL:",final,f"{TOTAL:.2f}s")
 if __name__=="__main__":
     gp=sys.argv[1]; mode=sys.argv[2] if len(sys.argv)>2 else "check"
-    G=json.load(open(gp,encoding="utf-8")); out=os.path.join(os.path.dirname(os.path.abspath(gp)),"out_"+G.get("slug","reel"))
+    G=json.load(open(gp,encoding="utf-8")); THEME=G.get("theme","oscuro")
+    if THEME not in("oscuro","claro"): raise SystemExit("theme tiene que ser oscuro o claro")
+    out=os.path.join(os.path.dirname(os.path.abspath(gp)),"out_"+G.get("slug","reel"))
     check(G)
     if mode in("preview","render"):
         seq=shots(G,out); contact(seq,out)

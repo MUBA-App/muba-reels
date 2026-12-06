@@ -20,6 +20,9 @@ Cada día salen tres reels distintos en Instagram y en Facebook, cada uno con su
 - 19:30, FAMILIAS. Un dato útil para quien busca o acompaña a alguien en una residencia, que da alcance y que los dueños también comparten. Sin pantalla de producto o con una mención mínima.
 Los tres reels del día no pueden compartir dato ni gancho, y conviene que no empiecen los tres con el mismo tipo de número (plata, porcentaje, cantidad). Si para alguna franja no aparece un dato nuevo que se pueda verificar, esa franja no se publica ese día, porque es preferible publicar dos reels firmes a tres con uno flojo.
 
+## Alternar el estilo visual
+El kit tiene dos estilos, que se eligen con el campo "theme" del guion: "oscuro" (fondo casi negro con turquesa, el de siempre) y "claro" (fondo marfil, texto oscuro, verde profundo y barra turquesa a la izquierda). Los reels se alternan uno y uno para que la grilla no se vea toda igual: mirá el "theme" del guion.json del último reel publicado (si no tiene el campo, es oscuro) y usá el contrario, y seguí alternando dentro del mismo día.
+
 ## Estructura que rinde
 - Gancho: un número grande y concreto en el primer fotograma, con una bajada de una línea que nombre al que mira ("en una residencia porteña", "si dirigís una residencia"). Tiene que leerse en menos de tres segundos.
 - Dos o tres pantallas de dato que escalan (día, mes, año; o punto, parte, total).
@@ -44,6 +47,7 @@ Los tres reels del día no pueden compartir dato ni gancho, y conviene que no em
 - 30 días como máximo entre evoluciones médicas, 12 por residente por año y 360 en una residencia de 30 plazas (Ley 5670, artículo 32, texto según Ley 6645; publicado en Instagram y en Facebook, 6/12/2026).
 - 10.950 registros de medicación por año en una residencia de 30 plazas, 30 por día y 1.560 controles de presión (Ley 5670, artículo 30, texto según Ley 6645; publicado en Instagram y en Facebook, 6/12/2026).
 - 1,7% de las personas mayores vive en viviendas colectivas (90.634, el 84% en hogares de ancianos) y 1.261.800 hogares de mayores de 65 que viven solos (Tejido Urbano sobre Censos 2010 y 2022; publicado en Instagram y en Facebook, 6/12/2026).
+- Esperanza de vida a los 75 años: 12,4 años las mujeres y 9,9 los varones; al nacer 80,2 años las mujeres en 2019 frente a 33,3 en 1880 (INDEC, Dosier de personas mayores, octubre de 2026; publicado en Instagram y en Facebook, 6/12/2026, estilo claro).
 Sumá a esta lista el tema de cada día al final de la corrida.
 
 ## Copys
