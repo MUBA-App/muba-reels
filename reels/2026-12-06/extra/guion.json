@@ -1,0 +1,15 @@
+{
+  "slug": "2026-12-06_evoluciones-30-dias",
+  "filename": "MUBA_reel_2026-12-06_evoluciones_30_dias",
+  "angulo": "dueños",
+  "source": "Cálculo de MUBA sobre el artículo 32 de la Ley 5670 de la Ciudad de Buenos Aires, texto según Ley 6645 (Boletín Oficial de la Ciudad, 6/6/2023).",
+  "slides": [
+    {"type": "data", "kick": "Si dirigís una residencia porteña", "num": "30 días", "cap": "es el máximo que puede pasar <b>entre dos evoluciones médicas</b> de cada residente.", "hold": 3.2},
+    {"type": "data", "kick": "Por cada residente", "num": "12", "cap": "evoluciones médicas <b>por año</b>, como mínimo.", "hold": 2.2},
+    {"type": "data", "kick": "En una residencia de 30 plazas", "num": "360", "cap": "evoluciones <b>por año</b>, además de un laboratorio anual por residente.", "hold": 3.0},
+    {"type": "statement", "html": "¿Podrías mostrar hoy <span class=\"acc\">la fecha de la última evolución</span> de cada residente?", "hold": 3.4},
+    {"type": "statement", "html": "<span class=\"dim\">Cuando ese dato está en una carpeta por residente,</span> controlarlo es <span class=\"acc\">revisar las carpetas una por una</span>.", "hold": 4.0},
+    {"type": "statement", "kick": "Gestión de residencias geriátricas, en desarrollo", "html": "Estamos construyendo MUBA GCS <span class=\"acc\">con dueños de residencias</span>. <span class=\"dim\">Buscamos las primeras diez.</span>", "hold": 4.0},
+    {"type": "end", "s": "Comentá LEGAJOS y te escribimos."}
+  ]
+}

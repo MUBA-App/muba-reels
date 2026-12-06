@@ -41,6 +41,7 @@ Los tres reels del día no pueden compartir dato ni gancho, y conviene que no em
 - 1.095 turnos por año por cada puesto de guardia, 21 por semana y 3,5 jornadas completas de 48 horas (cálculo sobre Ley 11.544; publicado en Instagram y en LinkedIn, 6/12/2026).
 - 1 de cada 3 establecimientos registrados en la Ciudad está en tres comunas, la 7 con 54, la 12 con 45 y la 11 con 39 (listado del Gobierno de la Ciudad al 28/10/2026; publicado en Instagram, 6/12/2026).
 - 13 derechos le reconoce la Ley 5670 a quien vive en una residencia de la Ciudad, y registro de acceso público y gratuito (artículos 5 y 8; publicado en Instagram, 6/12/2026).
+- 30 días como máximo entre evoluciones médicas, 12 por residente por año y 360 en una residencia de 30 plazas (Ley 5670, artículo 32, texto según Ley 6645; publicado en Instagram y en Facebook, 6/12/2026).
 Sumá a esta lista el tema de cada día al final de la corrida.
 
 ## Copys
