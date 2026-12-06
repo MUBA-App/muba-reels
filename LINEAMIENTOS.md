@@ -13,8 +13,8 @@ Conseguir conversaciones de venta con dueños y directores de residencias geriá
 ## Siempre piezas nuevas
 Cada reel se produce desde cero el día que se publica, con un dato y un guion nuevos. Nunca se vuelve a publicar un video ya hecho, ni el de reels/ ni los producidos antes de esta tarea, y tampoco se rehace un tema de la lista de ya publicados con otro texto. Si el dato del día coincide con uno de la lista, se elige otro.
 
-## Tres reels por día en Instagram y uno en LinkedIn (hora de la Argentina)
-Cada día salen tres reels distintos en Instagram, cada uno con su dato, su guion y su copy, y uno solo de ellos va también a LinkedIn.
+## Tres reels por día en Instagram y en Facebook, y uno en LinkedIn (hora de la Argentina)
+Cada día salen tres reels distintos en Instagram y en Facebook, cada uno con su dato, su guion y su copy (Facebook usa el mismo video y el mismo copy de Instagram), y uno solo de ellos va también a LinkedIn.
 - 08:30, DUEÑOS. Lunes, miércoles y viernes sobre plata y operación (cuánto cuesta algo que hoy se hace a mano: días que tarda un ingreso, horas de planillas, cobros que se atrasan, rotación de personal). Martes y jueves sobre norma e inspección (qué pide la normativa o la fiscalización y cuánto de eso es papel: legajos, evoluciones, protocolos, habilitación, dotación). Sábado y domingo sobre el día a día de la gestión (guardias, turnos, comunicación con las familias). Cierre con palabra clave para comentar o con una pregunta que el dueño pueda contestar. Este es el reel que también se publica en LinkedIn, todos los días.
 - 13:00, SECTOR. Un dato del envejecimiento o del mercado que un dueño compartiría con colegas (demografía, precios, oferta de plazas, empleo del sector). Cierre con invitación a mandarlo a un colega.
 - 19:30, FAMILIAS. Un dato útil para quien busca o acompaña a alguien en una residencia, que da alcance y que los dueños también comparten. Sin pantalla de producto o con una mención mínima.
