@@ -42,6 +42,7 @@ Los tres reels del día no pueden compartir dato ni gancho, y conviene que no em
 - 1 de cada 3 establecimientos registrados en la Ciudad está en tres comunas, la 7 con 54, la 12 con 45 y la 11 con 39 (listado del Gobierno de la Ciudad al 28/10/2026; publicado en Instagram, 6/12/2026).
 - 13 derechos le reconoce la Ley 5670 a quien vive en una residencia de la Ciudad, y registro de acceso público y gratuito (artículos 5 y 8; publicado en Instagram, 6/12/2026).
 - 30 días como máximo entre evoluciones médicas, 12 por residente por año y 360 en una residencia de 30 plazas (Ley 5670, artículo 32, texto según Ley 6645; publicado en Instagram y en Facebook, 6/12/2026).
+- 10.950 registros de medicación por año en una residencia de 30 plazas, 30 por día y 1.560 controles de presión (Ley 5670, artículo 30, texto según Ley 6645; publicado en Instagram y en Facebook, 6/12/2026).
 Sumá a esta lista el tema de cada día al final de la corrida.
 
 ## Copys
