@@ -1,0 +1,13 @@
+Cada puesto de guardia de una residencia geriátrica equivale a 1.095 turnos por año.
+
+Un puesto que tiene que estar cubierto las 24 horas son tres turnos de 8 horas por día, 21 por semana y 1.095 en el año. Como la jornada completa llega hasta 48 horas semanales, ese solo puesto equivale a 3,5 jornadas completas, y la cuenta todavía no incluye francos, vacaciones ni licencias.
+
+La lectura de gestión es que la dotación se define por la cantidad de turnos que hay que cubrir, y que cada ausencia obliga a reacomodar varios turnos. En muchas residencias esa grilla todavía se arma en un cuaderno, en una planilla o en un grupo de WhatsApp.
+
+En MUBA estamos construyendo GCS, un sistema de gestión para residencias geriátricas, junto a dueños de residencias, y buscamos las primeras diez.
+
+Si dirigís una residencia, ¿cómo arman hoy la grilla de guardias y quién resuelve los cambios de último momento?
+
+Cálculo de MUBA sobre turnos de 8 horas durante los 365 días del año. Base: Ley 11.544, artículo 1, tope general de 8 horas diarias o 48 semanales (Boletín Oficial, 17/9/1929).
+
+#Geriatricos #ResidenciasGeriatricas #GestionEnSalud #AdultosMayores

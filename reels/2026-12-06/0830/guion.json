@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-06_turnos-guardia",
+  "filename": "MUBA_reel_2026-12-06_turnos_guardia",
+  "angulo": "dueños",
+  "source": "Cálculo de MUBA sobre turnos de 8 horas durante los 365 días del año. Base: Ley 11.544, artículo 1, tope general de 8 horas diarias o 48 semanales (Boletín Oficial, 17/9/1929, texto consultado el 6/12/2026).",
+  "slides": [
+    {"type": "data", "kick": "Si dirigís una residencia geriátrica", "num": "1.095", "cap": "turnos por año hay que cubrir <b>por cada puesto de guardia</b>.", "hold": 2.8},
+    {"type": "data", "kick": "Un puesto cubierto las 24 horas", "num": "21", "cap": "turnos de 8 horas <b>por semana</b>.", "hold": 2.0},
+    {"type": "data", "kick": "Un puesto cubierto las 24 horas", "num": "3,5", "cap": "jornadas completas de 48 horas semanales <b>para ese solo puesto</b>.", "hold": 2.8},
+    {"type": "statement", "html": "Y esa cuenta todavía no incluye <span class=\"acc\">francos, vacaciones ni licencias</span>.", "hold": 3.0},
+    {"type": "statement", "html": "¿Cuánto tardás en saber <span class=\"acc\">quién cubre la noche de hoy</span>?", "hold": 3.2},
+    {"type": "statement", "html": "<span class=\"dim\">Cuando la grilla se lleva en un cuaderno o en el grupo de WhatsApp,</span> <span class=\"acc\">cada cambio de turno se rearma a mano</span>.", "hold": 4.2},
+    {"type": "statement", "kick": "Gestión de residencias geriátricas, en desarrollo", "html": "Estamos construyendo MUBA GCS <span class=\"acc\">junto a dueños de residencias</span>. <span class=\"dim\">Buscamos las primeras diez.</span>", "hold": 4.0},
+    {"type": "end", "s": "Comentá GUARDIAS y te escribimos."}
+  ]
+}

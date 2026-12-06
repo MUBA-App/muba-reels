@@ -38,6 +38,9 @@ Los tres reels del día no pueden compartir dato ni gancho, y conviene que no em
 - 39 puntos revisa la Ciudad al fiscalizar, 21 se comprueban en papel.
 - Una cama vacía deja de facturar $66.000 por día (publicado en Instagram y en LinkedIn, 5/12/2026).
 - 8 millones de argentinos tendrán 65 años o más en 2040, del 12% al 16,4% (INDEC, proyecciones 2022-2040; publicado en Instagram, 5/12/2026).
+- 1.095 turnos por año por cada puesto de guardia, 21 por semana y 3,5 jornadas completas de 48 horas (cálculo sobre Ley 11.544; publicado en Instagram y en LinkedIn, 6/12/2026).
+- 1 de cada 3 establecimientos registrados en la Ciudad está en tres comunas, la 7 con 54, la 12 con 45 y la 11 con 39 (listado del Gobierno de la Ciudad al 28/10/2026; publicado en Instagram, 6/12/2026).
+- 13 derechos le reconoce la Ley 5670 a quien vive en una residencia de la Ciudad, y registro de acceso público y gratuito (artículos 5 y 8; publicado en Instagram, 6/12/2026).
 Sumá a esta lista el tema de cada día al final de la corrida.
 
 ## Copys

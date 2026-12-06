@@ -1,0 +1,15 @@
+{
+  "slug": "2026-12-06_tres-comunas",
+  "filename": "MUBA_reel_2026-12-06_tres_comunas",
+  "angulo": "sector",
+  "source": "Conteo de MUBA sobre el listado de establecimientos geriátricos registrados por comuna que publica el Gobierno de la Ciudad de Buenos Aires, actualizado al 28/10/2026.",
+  "slides": [
+    {"type": "data", "kick": "Si tenés una residencia en la Ciudad de Buenos Aires", "num": "1 de cada 3", "cap": "establecimientos para personas mayores está en <b>solo tres comunas</b>.", "hold": 3.0},
+    {"type": "list", "kick": "Establecimientos registrados por comuna", "items": ["Comuna 7, con Flores y Parque Chacabuco, tiene <span class=\"acc\">54</span>", "Comuna 12 tiene <span class=\"acc\">45</span>", "Comuna 11 tiene <span class=\"acc\">39</span>"], "hold": 2.6},
+    {"type": "data", "kick": "Entre las tres comunas suman", "num": "138", "cap": "de los <b>más de 400</b> registrados en toda la Ciudad.", "hold": 2.6},
+    {"type": "data", "kick": "En la otra punta está la Comuna 8, con", "num": "3", "cap": "establecimientos registrados <b>en toda la comuna</b>.", "hold": 2.6},
+    {"type": "statement", "html": "¿Sabías cuántos colegas tenés <span class=\"acc\">en tu misma comuna</span>?", "hold": 3.2},
+    {"type": "statement", "html": "<span class=\"dim\">El listado es público y se actualiza,</span> así que vale la pena <span class=\"acc\">mirar cómo figura tu residencia</span>.", "hold": 4.0},
+    {"type": "end", "s": "Mandáselo a un colega de tu comuna."}
+  ]
+}

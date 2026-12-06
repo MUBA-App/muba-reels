@@ -1,0 +1,14 @@
+{
+  "slug": "2026-12-06_trece-derechos",
+  "filename": "MUBA_reel_2026-12-06_trece_derechos",
+  "angulo": "familias",
+  "source": "Fuente: Ley 5670 de la Ciudad de Buenos Aires, artículos 5 y 8, publicada en el Boletín Oficial de la Ciudad el 13/12/2016.",
+  "slides": [
+    {"type": "data", "kick": "Si un familiar tuyo vive en una residencia de la Ciudad", "num": "13", "cap": "derechos le reconoce <b>la Ley 5670</b>.", "hold": 2.8},
+    {"type": "list", "kick": "Entre esos derechos están", "items": ["Decidir su ingreso y su egreso", "Recibir a las visitas que autorice", "Tener información cierta, clara y detallada"], "hold": 2.8},
+    {"type": "statement", "src": true, "html": "También le reconoce <span class=\"acc\">la intimidad</span> y el derecho a <span class=\"acc\">que escuchen sus reclamos</span>.", "hold": 4.0},
+    {"type": "statement", "src": true, "html": "La misma ley crea un registro de establecimientos <span class=\"acc\">de acceso público y gratuito</span>.", "hold": 4.0},
+    {"type": "statement", "html": "<span class=\"dim\">Conocer estos derechos ayuda a</span> <span class=\"acc\">elegir y acompañar con más tranquilidad</span>.", "hold": 4.0},
+    {"type": "end", "s": "Guardalo y mandáselo a quien esté buscando residencia."}
+  ]
+}
