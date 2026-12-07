@@ -48,6 +48,9 @@ El kit tiene dos estilos, que se eligen con el campo "theme" del guion: "oscuro"
 - 10.950 registros de medicación por año en una residencia de 30 plazas, 30 por día y 1.560 controles de presión (Ley 5670, artículo 30, texto según Ley 6645; publicado en Instagram y en Facebook, 6/12/2026).
 - 1,7% de las personas mayores vive en viviendas colectivas (90.634, el 84% en hogares de ancianos) y 1.261.800 hogares de mayores de 65 que viven solos (Tejido Urbano sobre Censos 2010 y 2022; publicado en Instagram y en Facebook, 6/12/2026).
 - Esperanza de vida a los 75 años: 12,4 años las mujeres y 9,9 los varones; al nacer 80,2 años las mujeres en 2019 frente a 33,3 en 1880 (INDEC, Dosier de personas mayores, octubre de 2026; publicado en Instagram y en Facebook, 6/12/2026, estilo claro).
+- Al menos 1,5 sueldos por empleado paga una residencia en diciembre, con la segunda cuota del aguinaldo al 50% de la mejor remuneración del semestre, vencimiento el viernes 18/12 y unos 10 sueldos más en un equipo de 20 (cálculo sobre Ley 20.744, artículo 122, texto según Ley 27.073; publicado en Instagram, Facebook y LinkedIn, 7/12/2026, estilo oscuro).
+- 30,3% de las personas de 60 años y más tenía 75 o más en el censo de 2022, frente al 23,7% en 1980 (INDEC, Dosier de personas mayores, octubre de 2026; publicado en Instagram y en Facebook, 7/12/2026, estilo claro).
+- 7 categorías de establecimientos distingue la Ley 5670 (artículo 13 según Ley 6645) y la categoría de residencias y hogares de día consta en el registro (artículo 10; publicado en Instagram y en Facebook, 7/12/2026, estilo oscuro).
 Sumá a esta lista el tema de cada día al final de la corrida.
 
 ## Copys

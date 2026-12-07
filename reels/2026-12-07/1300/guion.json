@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-07_mayores-de-75",
+  "filename": "MUBA_reel_2026-12-07_mayores_de_75",
+  "angulo": "sector",
+  "theme": "claro",
+  "source": "Fuente: INDEC, Dosier estadístico de personas mayores 2026 (octubre de 2026), con datos de los censos de 1980 y 2022. La diferencia de 6,6 puntos es un cálculo de MUBA sobre esas cifras.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si dirigís una residencia geriátrica",
+      "num": "30,3%",
+      "cap": "de las personas mayores de la Argentina <b>tenía 75 años o más</b> en el censo de 2022.",
+      "hold": 3.2
+    },
+    {
+      "type": "data",
+      "kick": "En el censo de 1980 ese grupo era el",
+      "num": "23,7%",
+      "cap": "de las personas de <b>60 años y más</b>.",
+      "hold": 2.8
+    },
+    {
+      "type": "data",
+      "kick": "Entre 1980 y 2022 el grupo de 75 y más ganó",
+      "num": "6,6",
+      "cap": "puntos de peso <b>dentro de la población mayor</b>.",
+      "hold": 3.0
+    },
+    {
+      "type": "statement",
+      "html": "La población mayor crece y, además, <span class=\"acc\">cada vez tiene más edad</span>.",
+      "hold": 3.2
+    },
+    {
+      "type": "statement",
+      "html": "¿Cambió en estos años <span class=\"acc\">la edad con la que ingresan</span> los residentes a tu institución?",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Es un dato para conversar con colegas,</span> porque <span class=\"acc\">ayuda a pensar los próximos años del sector</span>.",
+      "hold": 3.8
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a un colega del sector."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-07_aguinaldo-diciembre",
+  "filename": "MUBA_reel_2026-12-07_aguinaldo_diciembre",
+  "angulo": "dueños",
+  "theme": "oscuro",
+  "source": "Cálculo de MUBA sobre la Ley de Contrato de Trabajo 20.744, artículo 122, texto según Ley 27.073 (Boletín Oficial, 20/1/2015, consultada el 7/12/2026).",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si dirigís una residencia geriátrica",
+      "num": "1,5",
+      "cap": "sueldos, como mínimo, paga tu residencia en diciembre <b>por cada empleado</b> que trabajó todo el semestre.",
+      "hold": 3.2
+    },
+    {
+      "type": "data",
+      "kick": "La segunda cuota del aguinaldo equivale al",
+      "num": "50%",
+      "cap": "de la <b>mejor remuneración mensual</b> del semestre.",
+      "hold": 2.8
+    },
+    {
+      "type": "data",
+      "kick": "Se paga hasta el viernes",
+      "num": "18/12",
+      "cap": "y en un equipo de 20 personas suma <b>unos 10 sueldos más</b> en el mismo mes.",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "html": "¿Ya tenés calculado <span class=\"acc\">cuánto suma el aguinaldo</span> de todo tu equipo?",
+      "hold": 3.2
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Cuando las horas extras y los adicionales del semestre están en planillas separadas,</span> <span class=\"acc\">la cuenta se arma empleado por empleado</span>.",
+      "hold": 4.2
+    },
+    {
+      "type": "statement",
+      "kick": "Gestión de residencias geriátricas, en desarrollo",
+      "html": "Estamos construyendo MUBA GCS <span class=\"acc\">junto a dueños de residencias</span>. <span class=\"dim\">Buscamos las primeras diez.</span>",
+      "hold": 3.8
+    },
+    {
+      "type": "end",
+      "s": "Comentá AGUINALDO y te escribimos."
+    }
+  ]
+}
