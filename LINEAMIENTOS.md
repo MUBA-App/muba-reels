@@ -51,6 +51,9 @@ El kit tiene dos estilos, que se eligen con el campo "theme" del guion: "oscuro"
 - Al menos 1,5 sueldos por empleado paga una residencia en diciembre, con la segunda cuota del aguinaldo al 50% de la mejor remuneración del semestre, vencimiento el viernes 18/12 y unos 10 sueldos más en un equipo de 20 (cálculo sobre Ley 20.744, artículo 122, texto según Ley 27.073; publicado en Instagram, Facebook y LinkedIn, 7/12/2026, estilo oscuro).
 - 30,3% de las personas de 60 años y más tenía 75 o más en el censo de 2022, frente al 23,7% en 1980 (INDEC, Dosier de personas mayores, octubre de 2026; publicado en Instagram y en Facebook, 7/12/2026, estilo claro).
 - 7 categorías de establecimientos distingue la Ley 5670 (artículo 13 según Ley 6645) y la categoría de residencias y hogares de día consta en el registro (artículo 10; publicado en Instagram y en Facebook, 7/12/2026, estilo oscuro).
+- 3 libros foliados y refrendados por la autoridad de aplicación (Libro de Inspecciones, Libro de Registro de Residentes o Concurrentes y Registro de Enfermería) y 60 días para informar cambios en los datos del registro (Ley 5670, artículo 27, y artículo 12 según Ley 6645; publicado en Instagram, Facebook y LinkedIn, 8/12/2026, estilo claro).
+- 71,6% de las personas en edad jubilatoria vivía solo de la jubilación, 11,9% la combinaba con trabajo y 1 de cada 10 no tenía cobertura previsional (INDEC, Dosier de personas mayores, octubre de 2026, EPH total urbano del tercer trimestre de 2025; publicado en Instagram y en Facebook, 8/12/2026, estilo oscuro).
+- Desde 2023 la ley porteña contempla la visita de la mascota en las residencias, con mascota previa al ingreso, días y horarios acordados y certificado veterinario (Ley 5670, artículo 4 según Ley 6645; publicado en Instagram y en Facebook, 8/12/2026, estilo claro).
 Sumá a esta lista el tema de cada día al final de la corrida.
 
 ## Copys

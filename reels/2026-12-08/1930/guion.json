@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-08_visita-de-la-mascota",
+  "filename": "MUBA_reel_2026-12-08_visita_de_la_mascota",
+  "angulo": "familias",
+  "theme": "claro",
+  "source": "Fuente: Ley 5670 de la Ciudad de Buenos Aires, artículo 4 según Ley 6645 (Boletín Oficial de la Ciudad, 6/6/2023), y artículo 5, inciso l.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si tenés un familiar en una residencia porteña",
+      "num": "2023",
+      "cap": "es el año desde el que la ley porteña <b>contempla las visitas de su mascota</b>.",
+      "hold": 3.2
+    },
+    {
+      "type": "list",
+      "kick": "Según la ley, la visita es posible cuando",
+      "items": [
+        "La persona ya tenía la mascota antes de ingresar",
+        "Los días y los horarios se acuerdan con la residencia",
+        "La mascota cuenta con certificado veterinario"
+      ],
+      "hold": 4.6
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "El cambio llegó con la Ley 6645, <span class=\"acc\">publicada el 6 de junio de 2023</span> en el Boletín Oficial de la Ciudad.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Aparte, la Ley 5670 reconoce el derecho a recibir <span class=\"acc\">las visitas que la persona mayor autorice</span>.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Preguntar en la residencia cómo se coordinan estas visitas</span> <span class=\"acc\">ayuda a organizarlas con tiempo</span>.",
+      "hold": 4.0
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a quien le pueda servir."
+    }
+  ]
+}

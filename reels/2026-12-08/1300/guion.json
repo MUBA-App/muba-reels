@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-08_solo-de-la-jubilacion",
+  "filename": "MUBA_reel_2026-12-08_solo_de_la_jubilacion",
+  "angulo": "sector",
+  "theme": "oscuro",
+  "source": "Fuente: INDEC, Dosier estadístico de personas mayores 2026 (octubre de 2026), con datos de la Encuesta Permanente de Hogares (total nacional urbano) del tercer trimestre de 2025.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si dirigís una residencia geriátrica",
+      "num": "71,6%",
+      "cap": "de las personas en edad jubilatoria de la Argentina urbana <b>vivía solo de la jubilación</b> en 2025.",
+      "hold": 3.2
+    },
+    {
+      "type": "data",
+      "kick": "La jubilación se combinaba con trabajo para el",
+      "num": "11,9%",
+      "cap": "de las personas en <b>edad jubilatoria</b>.",
+      "hold": 3.4
+    },
+    {
+      "type": "data",
+      "kick": "Y no contaba con cobertura previsional",
+      "num": "1 de 10",
+      "cap": "personas en edad jubilatoria, <b>según el mismo informe</b>.",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "html": "¿En cuántos casos de tu residencia <span class=\"acc\">la familia completa la cuota</span>?",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Es un dato para tener a mano</span> cuando <span class=\"acc\">una familia pregunta cómo afrontar la cuota</span>.",
+      "hold": 4.2
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a un colega del sector."
+    }
+  ]
+}
