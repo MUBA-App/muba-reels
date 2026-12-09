@@ -1,0 +1,54 @@
+{
+  "slug": "2026-12-09_nueve-perfiles",
+  "filename": "MUBA_reel_2026-12-09_nueve_perfiles",
+  "angulo": "familias",
+  "theme": "oscuro",
+  "source": "Fuente: Ley 5670 de la Ciudad de Buenos Aires, artículos 17 y 18 según Ley 6645 (Boletín Oficial de la Ciudad, 6/6/2023), consultada el 9/12/2026.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si tenés un familiar en una residencia porteña",
+      "num": "9",
+      "cap": "perfiles de personal nombra la ley de la Ciudad para <b>los establecimientos para personas mayores</b>.",
+      "hold": 3.2
+    },
+    {
+      "type": "list",
+      "kick": "El artículo 17 de la Ley 5670 menciona",
+      "items": [
+        "Médico geriatra, de familia o de medicina interna",
+        "Psiquiatra",
+        "Licenciado en Psicología",
+        "Licenciado en Nutrición",
+        "Terapia ocupacional, musicoterapia, kinesiología o recreación"
+      ],
+      "hold": 2.8
+    },
+    {
+      "type": "list",
+      "kick": "Y también",
+      "items": [
+        "Enfermero",
+        "Auxiliar de enfermería",
+        "Asistente gerontológico",
+        "Mucama o mucamo"
+      ],
+      "hold": 2.8
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "<span class=\"dim\">La cantidad de personal y la carga horaria mínima</span> las fija la reglamentación <span class=\"acc\">según las plazas y la clasificación</span>.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Conocer quiénes forman el equipo</span> <span class=\"acc\">ayuda a saber a quién consultarle cada tema</span>.",
+      "hold": 3.6
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a quien le pueda servir."
+    }
+  ]
+}

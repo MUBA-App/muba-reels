@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-09_feriados-trabajados",
+  "filename": "MUBA_reel_2026-12-09_feriados_trabajados",
+  "angulo": "dueños",
+  "theme": "oscuro",
+  "source": "Fuente: Ley 20.744 de Contrato de Trabajo, artículo 166, y Ley 27.399 de feriados nacionales, consultadas el 9/12/2026. El ejemplo de 8 personas por feriado es un cálculo de MUBA sobre esa regla.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si dirigís una residencia geriátrica",
+      "num": "100%",
+      "cap": "más se paga cada jornada trabajada en un <b>feriado nacional</b>.",
+      "hold": 3.0
+    },
+    {
+      "type": "data",
+      "kick": "En las próximas semanas caen",
+      "num": "2",
+      "cap": "feriados nacionales inamovibles, el <b>25 de diciembre</b> y el <b>1 de enero</b>.",
+      "hold": 3.4
+    },
+    {
+      "type": "data",
+      "kick": "Cálculo de MUBA: con 8 personas por feriado son",
+      "num": "16",
+      "cap": "jornadas con recargo, que equivalen a <b>16 jornales adicionales</b>.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "¿Ya tenés definido <span class=\"acc\">quién cubre cada uno de los dos feriados</span>?",
+      "hold": 3.2
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Cuando el esquema de guardias se arma en una planilla y en el grupo de WhatsApp,</span> <span class=\"acc\">el costo de cada feriado suele verse recién al liquidar</span>.",
+      "hold": 4.4
+    },
+    {
+      "type": "statement",
+      "kick": "Gestión de residencias geriátricas, en desarrollo",
+      "html": "Estamos construyendo MUBA GCS <span class=\"acc\">junto a dueños de residencias</span> <span class=\"dim\">y buscamos las primeras diez.</span>",
+      "hold": 3.8
+    },
+    {
+      "type": "end",
+      "s": "Comentá FERIADOS y te escribimos."
+    }
+  ]
+}

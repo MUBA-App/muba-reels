@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-09_mujeres-de-85",
+  "filename": "MUBA_reel_2026-12-09_mujeres_de_85",
+  "angulo": "sector",
+  "theme": "claro",
+  "source": "Fuente: INDEC, Dosier estadístico de personas mayores 2024 (octubre de 2024) y Dosier estadístico por el Día Internacional de la Mujer (marzo de 2026), con datos del Censo 2022.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si trabajás en el sector geriátrico",
+      "num": "228",
+      "cap": "mujeres había por cada 100 varones entre las personas de <b>85 años y más</b> en la Argentina.",
+      "hold": 3.4
+    },
+    {
+      "type": "data",
+      "kick": "En el total de la población del país había",
+      "num": "107",
+      "cap": "mujeres por cada <b>100 varones</b>, según el mismo censo.",
+      "hold": 3.6
+    },
+    {
+      "type": "data",
+      "kick": "Y por cada 100 personas de 65 años y más había",
+      "num": "10,4",
+      "cap": "que tenían <b>85 años o más</b> en 2022.",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "html": "¿Cuántas de las personas que viven en tu residencia <span class=\"acc\">son mujeres de más de 85 años</span>?",
+      "hold": 4.0
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Es un dato para tener presente</span> cuando se piensan <span class=\"acc\">las habitaciones, las actividades y el equipo</span>.",
+      "hold": 4.0
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a un colega del sector."
+    }
+  ]
+}
