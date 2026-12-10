@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-10_mayores-que-alquilan",
+  "filename": "MUBA_reel_2026-12-10_mayores_que_alquilan",
+  "angulo": "sector",
+  "theme": "oscuro",
+  "source": "Fuente: INDEC, Dosier estadístico de personas mayores 2026 (octubre de 2026), con datos de los censos 2001, 2010 y 2022. Total del país.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si trabajás en el sector geriátrico",
+      "num": "11,2%",
+      "cap": "de los hogares con jefe o cónyuge de <b>60 años y más</b> alquilaba su vivienda en 2022.",
+      "hold": 3.4
+    },
+    {
+      "type": "data",
+      "kick": "En el censo de 2001 ese porcentaje era de",
+      "num": "6,6%",
+      "cap": "según la serie que publicó el <b>INDEC</b>.",
+      "hold": 3.0
+    },
+    {
+      "type": "data",
+      "kick": "En 2022 era propietario de su vivienda el",
+      "num": "79%",
+      "cap": "de esos hogares, frente al <b>65,7%</b> del total de los hogares del país.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "¿Cuántas de las familias que te consultan <span class=\"acc\">hablan de la vivienda</span> cuando piensan en el ingreso?",
+      "hold": 4.0
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Es un dato para tener presente</span> cuando una familia evalúa <span class=\"acc\">cómo sostener una plaza en el tiempo</span>.",
+      "hold": 4.0
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a un colega del sector."
+    }
+  ]
+}

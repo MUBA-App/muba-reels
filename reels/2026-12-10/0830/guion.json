@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-10_veinte-horas",
+  "filename": "MUBA_reel_2026-12-10_veinte_horas",
+  "angulo": "dueños",
+  "theme": "claro",
+  "source": "Fuente: Ley 5670 de la Ciudad de Buenos Aires, artículo 12 según Ley 6645 (Boletín Oficial de la Ciudad, 6/6/2023) y artículo 19, consultada el 10/12/2026.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si dirigís una residencia en la Ciudad",
+      "num": "20",
+      "cap": "horas de capacitación por año, como mínimo, tiene que acreditar <b>la dirección</b> para seguir en su función.",
+      "hold": 3.4
+    },
+    {
+      "type": "data",
+      "kick": "El mismo artículo fija un tope de",
+      "num": "5",
+      "cap": "establecimientos para <b>un mismo Director Institucional</b>.",
+      "hold": 3.0
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Además, todo el personal <span class=\"acc\">tiene que contar con capacitación en Gerontología</span>, <span class=\"dim\">con cursos de reconocimiento oficial.</span>",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "¿Dónde están hoy <span class=\"acc\">las constancias de los cursos de este año</span>?",
+      "hold": 3.2
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Cuando cada certificado queda en una carpeta, en un mail o en un teléfono,</span> <span class=\"acc\">reunirlos para mostrarlos lleva su tiempo</span>.",
+      "hold": 4.2
+    },
+    {
+      "type": "statement",
+      "kick": "Gestión de residencias geriátricas, en desarrollo",
+      "html": "Estamos construyendo MUBA GCS <span class=\"acc\">junto a dueños de residencias</span> <span class=\"dim\">y buscamos las primeras diez.</span>",
+      "hold": 3.8
+    },
+    {
+      "type": "end",
+      "s": "Comentá CURSOS y te escribimos."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-10_legajo-personal",
+  "filename": "MUBA_reel_2026-12-10_legajo_personal",
+  "angulo": "familias",
+  "theme": "claro",
+  "source": "Fuente: Ley 5670 de la Ciudad de Buenos Aires, artículo 31 según Ley 6645 (Boletín Oficial de la Ciudad, 6/6/2023), consultada el 10/12/2026.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si tenés un familiar en una residencia porteña",
+      "num": "4",
+      "cap": "elementos reúne <b>el legajo personal</b> que la ley de la Ciudad prevé para cada residente.",
+      "hold": 3.6
+    },
+    {
+      "type": "list",
+      "kick": "El artículo 31 de la Ley 5670 menciona",
+      "items": [
+        "Copia de su documentación personal",
+        "Datos de las personas de contacto",
+        "Informes periódicos de los profesionales",
+        "Su historia clínica"
+      ],
+      "hold": 4.0
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "<span class=\"dim\">La ley indica que los legajos</span> tienen que estar actualizados <span class=\"acc\">y a disposición de los organismos de control</span>.",
+      "hold": 4.2
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Si cambiaste de teléfono o de domicilio,</span> <span class=\"acc\">avisarle a la residencia ayuda a que tus datos de contacto estén al día</span>.",
+      "hold": 4.6
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a quien le pueda servir."
+    }
+  ]
+}
