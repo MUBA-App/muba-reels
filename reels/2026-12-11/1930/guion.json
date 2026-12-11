@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-11_responsables-primarios",
+  "filename": "MUBA_reel_2026-12-11_responsables_primarios",
+  "angulo": "familias",
+  "theme": "oscuro",
+  "source": "Fuente: Ley 5670 de la Ciudad de Buenos Aires, artículo 6 (Boletín Oficial de la Ciudad, 13/12/2016), consultada el 11/12/2026.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si acompañás a alguien en una residencia porteña",
+      "num": "5",
+      "cap": "figuras nombra la ley de la Ciudad como <b>responsables primarios</b> de quien vive ahí.",
+      "hold": 3.6
+    },
+    {
+      "type": "list",
+      "kick": "El artículo 6 de la Ley 5670 menciona",
+      "items": [
+        "Hijos",
+        "Nietos",
+        "Cónyuge o concubino",
+        "Curador",
+        "Apoderado para el cobro de los haberes"
+      ],
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "<span class=\"dim\">Les corresponden los cuidados relacionados con</span> <span class=\"acc\">la salud, la vida social, los trámites y los traslados</span>.",
+      "hold": 4.2
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Como excepción, la persona mayor puede elegir a un tercero,</span> <span class=\"acc\">siempre que esa persona lo acepte</span>.",
+      "hold": 4.2
+    },
+    {
+      "type": "end",
+      "s": "Compartilo con tu familia."
+    }
+  ]
+}

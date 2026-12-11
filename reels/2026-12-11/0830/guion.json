@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-11_vacaciones-del-equipo",
+  "filename": "MUBA_reel_2026-12-11_vacaciones_del_equipo",
+  "angulo": "dueños",
+  "theme": "oscuro",
+  "source": "Cálculo de MUBA sobre la Ley 20.744 de Contrato de Trabajo, artículos 150 y 155, consultada el 11/12/2026. Con más antigüedad los días son más.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si dirigís una residencia con 20 empleados",
+      "num": "280",
+      "cap": "días de vacaciones, como mínimo, hay que cubrir <b>cada año</b>.",
+      "hold": 3.2
+    },
+    {
+      "type": "data",
+      "kick": "La cuenta parte de un piso de",
+      "num": "14",
+      "cap": "días corridos por persona, que es lo que fija la ley <b>con hasta 5 años de antigüedad</b>.",
+      "hold": 3.6
+    },
+    {
+      "type": "data",
+      "kick": "Cada día de vacaciones vale el sueldo dividido por",
+      "num": "25",
+      "cap": "y por eso 14 días equivalen al <b>56% de un sueldo</b>, que se paga al iniciar la licencia.",
+      "hold": 4.0
+    },
+    {
+      "type": "statement",
+      "html": "¿Ya está armado <span class=\"acc\">quién cubre a quién</span> este verano?",
+      "hold": 3.2
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Cuando el cronograma vive en una planilla y los cambios llegan por WhatsApp,</span> <span class=\"acc\">armar cada reemplazo lleva más tiempo del que parece</span>.",
+      "hold": 4.4
+    },
+    {
+      "type": "statement",
+      "kick": "Gestión de residencias geriátricas, en desarrollo",
+      "html": "MUBA GCS se está construyendo <span class=\"acc\">junto a dueños de residencias</span> <span class=\"dim\">y buscamos las primeras diez.</span>",
+      "hold": 3.8
+    },
+    {
+      "type": "end",
+      "s": "Comentá VACACIONES y te escribimos."
+    }
+  ]
+}

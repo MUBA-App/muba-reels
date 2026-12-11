@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-11_casadas-o-unidas",
+  "filename": "MUBA_reel_2026-12-11_casadas_o_unidas",
+  "angulo": "sector",
+  "theme": "claro",
+  "source": "Fuente: INDEC, Dosier estadístico de personas mayores 2026 (octubre de 2026), con datos de la EPH del tercer trimestre de 2025. Total nacional urbano.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si trabajás con personas mayores",
+      "num": "42",
+      "cap": "de cada 100 mujeres de <b>60 años y más</b> estaban casadas o unidas en 2025.",
+      "hold": 3.6
+    },
+    {
+      "type": "data",
+      "kick": "Entre los varones de la misma edad eran",
+      "num": "66",
+      "cap": "de cada 100, según el dosier que publicó el <b>INDEC</b>.",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "<span class=\"dim\">El mismo informe señala que entre las mujeres mayores</span> <span class=\"acc\">son más frecuentes la viudez y los hogares unipersonales</span>.",
+      "hold": 4.4
+    },
+    {
+      "type": "statement",
+      "html": "¿Quién figura como <span class=\"acc\">contacto principal</span> de cada persona que vive en tu residencia?",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Es un dato para tener presente</span> cuando pensás <span class=\"acc\">con quién se conversa en cada familia</span>.",
+      "hold": 4.0
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a un colega del sector."
+    }
+  ]
+}
