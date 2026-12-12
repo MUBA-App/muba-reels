@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-12_horas-nocturnas",
+  "filename": "MUBA_reel_2026-12-12_horas_nocturnas",
+  "angulo": "dueños",
+  "theme": "claro",
+  "source": "Cálculo de MUBA sobre la franja nocturna de 21 a 6, que suma 9 horas por noche durante 365 días. Base: Ley 20.744, artículo 200, texto vigente consultado el 12/12/2026.",
+  "slides": [
+    {"type": "data", "kick": "Si dirigís una residencia geriátrica", "num": "3.285", "cap": "horas nocturnas por año suma <b>cada puesto que se cubre toda la noche</b>.", "hold": 3.0},
+    {"type": "data", "kick": "La ley cuenta como nocturna la franja de 21 a 6", "num": "9 horas", "cap": "por noche, <b>los 365 días del año</b>.", "hold": 2.6},
+    {"type": "data", "kick": "La jornada íntegramente nocturna llega hasta", "num": "7 horas", "cap": "salvo en los horarios rotativos del <b>trabajo por equipos</b>.", "hold": 3.2},
+    {"type": "data", "kick": "Cuando un turno alterna horas de día y de noche", "num": "8 minutos", "cap": "se reducen de la jornada o se pagan como tiempo suplementario <b>por cada hora nocturna</b>.", "hold": 3.6},
+    {"type": "statement", "html": "¿Sabés hoy <span class=\"acc\">cuántas horas nocturnas</span> hizo cada persona de tu equipo este mes?", "hold": 3.4},
+    {"type": "statement", "html": "<span class=\"dim\">Cuando la grilla de guardias se lleva en una planilla,</span> <span class=\"acc\">esa cuenta se hace a mano antes de cada liquidación</span>.", "hold": 4.0},
+    {"type": "statement", "kick": "Gestión de residencias geriátricas, en desarrollo", "html": "MUBA GCS se está construyendo <span class=\"acc\">junto a dueños de residencias</span>. <span class=\"dim\">Buscamos las primeras diez.</span>", "hold": 3.8},
+    {"type": "end", "s": "Comentá NOCHES y te escribimos."}
+  ]
+}

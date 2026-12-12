@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-12_jubilacion-72-de-100",
+  "filename": "MUBA_reel_2026-12-12_jubilacion_72_de_100",
+  "angulo": "sector",
+  "theme": "oscuro",
+  "source": "Fuente: INDEC, Dosier estadístico de personas mayores 2026 (octubre de 2026), con datos de la ANSES sobre jubilaciones del SIPA a junio de 2026.",
+  "slides": [
+    {"type": "data", "kick": "Si tenés una residencia para personas mayores", "num": "$72", "cap": "recibía en promedio una mujer por su jubilación <b>por cada $100 de un varón</b>, en junio de 2026.", "hold": 3.6},
+    {"type": "data", "kick": "Entre los varones con cobertura previsional del SIPA", "num": "51%", "cap": "accedió a la jubilación <b>a través de sus aportes</b>.", "hold": 2.8},
+    {"type": "data", "kick": "Entre las mujeres con cobertura previsional del SIPA", "num": "21%", "cap": "accedió a través de sus aportes, y <b>el resto lo hizo por moratoria</b>.", "hold": 3.4},
+    {"type": "statement", "src": true, "html": "<span class=\"dim\">Son datos de la ANSES sobre las jubilaciones del SIPA,</span> <span class=\"acc\">publicados por el INDEC en octubre</span>.", "hold": 3.6},
+    {"type": "statement", "html": "<span class=\"dim\">Es un dato para tener a mano</span> cuando una familia <span class=\"acc\">arma el presupuesto del cuidado</span>.", "hold": 3.8},
+    {"type": "statement", "html": "¿Qué parte de la cuota cubre hoy <span class=\"acc\">la jubilación de cada residente</span>?", "hold": 3.4},
+    {"type": "end", "s": "Mandáselo a un colega del sector."}
+  ]
+}

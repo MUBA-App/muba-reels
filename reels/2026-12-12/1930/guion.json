@@ -1,0 +1,15 @@
+{
+  "slug": "2026-12-12_ingreso-fuera-de-visitas",
+  "filename": "MUBA_reel_2026-12-12_ingreso_fuera_de_visitas",
+  "angulo": "familias",
+  "theme": "claro",
+  "source": "Fuente: Ley 5670 de la Ciudad de Buenos Aires, artículo 7 (Boletín Oficial de la Ciudad, 13/12/2016), consultada el 12/12/2026.",
+  "slides": [
+    {"type": "data", "kick": "Si tenés a tu cargo a alguien que vive en una residencia porteña", "num": "Art. 7", "cap": "de la Ley 5670 dice que el ingreso <b>no se limita al horario de visitas</b>.", "hold": 3.6},
+    {"type": "statement", "src": true, "html": "La ley permite que la persona a cargo ingrese <span class=\"acc\">en cualquier momento del día</span> <span class=\"dim\">para comprobar las condiciones generales de alojamiento.</span>", "hold": 4.2},
+    {"type": "statement", "html": "<span class=\"dim\">Ese ingreso tiene que respetar</span> <span class=\"acc\">el descanso, la tranquilidad y la seguridad</span> <span class=\"dim\">de quienes viven ahí.</span>", "hold": 3.8},
+    {"type": "list", "kick": "La ley pide que se informe de dos maneras", "items": ["Por escrito y en un lugar visible del ingreso", "Por escrito a la persona a cargo"], "hold": 3.6},
+    {"type": "statement", "html": "<span class=\"dim\">Es un tema para conversar con la residencia</span> <span class=\"acc\">desde el momento del ingreso</span>.", "hold": 3.6},
+    {"type": "end", "s": "Guardalo para cuando lo necesites."}
+  ]
+}
