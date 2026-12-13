@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-13_activos-en-edad-jubilatoria",
+  "filename": "MUBA_reel_2026-12-13_activos_en_edad_jubilatoria",
+  "angulo": "sector",
+  "theme": "claro",
+  "source": "Fuente: INDEC, Dosier estadístico de personas mayores 2026 (octubre de 2026), EPH total urbano, tercer trimestre de 2025.",
+  "slides": [
+    {"type": "data", "kick": "Si trabajás con personas mayores", "num": "20,6%", "cap": "de las personas en edad jubilatoria <b>trabajaba o buscaba trabajo</b> en el tercer trimestre de 2025.", "hold": 3.6},
+    {"type": "data", "kick": "La tasa de empleo de ese mismo grupo fue de", "num": "20,0%", "cap": "y las dos tasas fueron <b>las más altas de la serie 2016 a 2025</b>.", "hold": 3.2},
+    {"type": "data", "kick": "Entre las personas de 75 años y más", "num": "6,5%", "cap": "seguía <b>activa en el mercado de trabajo</b>.", "hold": 2.8},
+    {"type": "statement", "src": true, "html": "<span class=\"dim\">Son datos de la Encuesta Permanente de Hogares,</span> <span class=\"acc\">que el INDEC publicó en su dosier de personas mayores de 2026</span>.", "hold": 3.8},
+    {"type": "statement", "html": "En 2025, alrededor de una de cada cinco personas en edad de jubilarse <span class=\"acc\">seguía en el mercado de trabajo</span>.", "hold": 3.8},
+    {"type": "statement", "html": "¿Lo ves también en <span class=\"acc\">las familias que consultan</span> en tu residencia?", "hold": 3.4},
+    {"type": "end", "s": "Mandáselo a un colega del sector."}
+  ]
+}

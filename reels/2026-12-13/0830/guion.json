@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-13_descanso-semanal",
+  "filename": "MUBA_reel_2026-12-13_descanso_semanal",
+  "angulo": "dueños",
+  "theme": "oscuro",
+  "source": "Cálculo de MUBA sobre las 35 horas que van de las 13 del sábado a las 24 del domingo, durante 52 semanas. Base: Ley 20.744, artículo 204, texto vigente consultado el 13/12/2026.",
+  "slides": [
+    {"type": "data", "kick": "Si dirigís una residencia geriátrica", "num": "35 horas", "cap": "dura el descanso semanal que fija la ley, <b>de las 13 del sábado a las 24 del domingo</b>.", "hold": 3.2},
+    {"type": "statement", "src": true, "html": "Quien trabaja en esa franja tiene un <span class=\"acc\">descanso compensatorio de la misma duración</span>, <span class=\"dim\">según el artículo 204 de la Ley de Contrato de Trabajo.</span>", "hold": 4.0},
+    {"type": "data", "kick": "En una residencia, esa franja se cubre", "num": "52", "cap": "fines de semana por año, <b>porque el cuidado no se interrumpe</b>.", "hold": 2.8},
+    {"type": "data", "kick": "Por cada puesto que se cubre de corrido", "num": "1.820", "cap": "horas de fin de semana por año, <b>que son 35 horas por 52 semanas</b>.", "hold": 3.2},
+    {"type": "statement", "html": "¿Sabés hoy <span class=\"acc\">quién tiene pendiente un franco compensatorio</span> en tu equipo?", "hold": 3.4},
+    {"type": "statement", "html": "<span class=\"dim\">Cuando los francos se anotan en una planilla o en el grupo de WhatsApp,</span> <span class=\"acc\">esa cuenta se rehace a mano cada semana</span>.", "hold": 4.0},
+    {"type": "statement", "kick": "Gestión de residencias geriátricas, en desarrollo", "html": "Estamos armando MUBA GCS <span class=\"acc\">junto a dueños de residencias</span>. <span class=\"dim\">Buscamos las primeras diez.</span>", "hold": 3.8},
+    {"type": "end", "s": "Comentá FRANCOS y te escribimos."}
+  ]
+}

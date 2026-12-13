@@ -1,0 +1,15 @@
+{
+  "slug": "2026-12-13_jerarquia-constitucional",
+  "filename": "MUBA_reel_2026-12-13_jerarquia_constitucional",
+  "angulo": "familias",
+  "theme": "oscuro",
+  "source": "Fuente: Ley 27.700 (Boletín Oficial, 30/11/2022) y Convención Interamericana sobre la Protección de los Derechos Humanos de las Personas Mayores, artículo 12, aprobada por Ley 27.360.",
+  "slides": [
+    {"type": "data", "kick": "Si acompañás a alguien que vive en una residencia", "num": "2022", "cap": "es el año en que la convención sobre los derechos de las personas mayores <b>obtuvo jerarquía constitucional</b> en la Argentina.", "hold": 4.0},
+    {"type": "statement", "src": true, "html": "La Ley 27.700 le dio ese rango a la <span class=\"acc\">Convención Interamericana sobre la Protección de los Derechos Humanos de las Personas Mayores</span>.", "hold": 4.2},
+    {"type": "statement", "html": "Su artículo 12 trata sobre los derechos de <span class=\"acc\">quien recibe servicios de cuidado a largo plazo</span>.", "hold": 3.6},
+    {"type": "list", "kick": "Entre otros temas, ese artículo habla de", "items": ["El acceso a la información y al expediente personal", "La privacidad y la intimidad", "La interacción con la familia y con otras personas"], "hold": 4.4},
+    {"type": "statement", "html": "<span class=\"dim\">Es un buen punto de partida para conversar con la residencia</span> <span class=\"acc\">sobre cómo se organiza cada uno de esos temas</span>.", "hold": 3.8},
+    {"type": "end", "s": "Guardalo para cuando lo necesites."}
+  ]
+}
