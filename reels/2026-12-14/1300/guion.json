@@ -1,0 +1,15 @@
+{
+  "slug": "2026-12-14_afiliacion-a-salud",
+  "filename": "MUBA_reel_2026-12-14_afiliacion_a_salud",
+  "angulo": "sector",
+  "theme": "oscuro",
+  "source": "Fuente: INDEC, Dosier estadístico de personas mayores 2026 (octubre de 2026), EPH total urbano, tercer trimestre de 2025.",
+  "slides": [
+    {"type": "data", "kick": "Un dato para quienes dirigen residencias", "num": "93,0%", "cap": "de las personas de 60 años y más de las zonas urbanas <b>está afiliada a algún sistema de salud</b>.", "hold": 3.6},
+    {"type": "data", "kick": "A partir de los 75 años la afiliación es de", "num": "98,0%", "cap": "y entre las de 60 a 74 años es de <b>90,7%</b>.", "hold": 3.2},
+    {"type": "data", "kick": "Entre las mujeres de 60 años y más llega a", "num": "96,7%", "cap": "y entre los varones de la misma edad es de <b>88,0%</b>.", "hold": 3.2},
+    {"type": "statement", "src": true, "html": "El INDEC cuenta como afiliación a <span class=\"acc\">la obra social, la prepaga, la mutual o el servicio de emergencia</span>, <span class=\"dim\">con datos de la Encuesta Permanente de Hogares de 2025.</span>", "hold": 4.4},
+    {"type": "statement", "html": "¿Qué coberturas son <span class=\"acc\">las más frecuentes</span> entre quienes viven en tu residencia?", "hold": 3.4},
+    {"type": "end", "s": "Mandáselo a un colega del sector."}
+  ]
+}

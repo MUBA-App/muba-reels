@@ -1,0 +1,15 @@
+{
+  "slug": "2026-12-14_ocho-horas-de-visitas",
+  "filename": "MUBA_reel_2026-12-14_ocho_horas_de_visitas",
+  "angulo": "familias",
+  "theme": "claro",
+  "source": "Fuente: Decreto 170/18 de la Ciudad de Buenos Aires, Anexo I, artículo 5, inciso l, reglamentario de la Ley 5670 (Boletín Oficial de la Ciudad, 31/05/2018), consultado el 14/12/2026.",
+  "slides": [
+    {"type": "data", "kick": "Si acompañás a alguien en una residencia porteña", "num": "8 horas", "cap": "por día, como mínimo, es el tiempo de visitas que prevé <b>la reglamentación porteña</b>.", "hold": 3.8},
+    {"type": "statement", "src": true, "html": "El Decreto 170/18, que reglamenta la Ley 5670, se refiere a <span class=\"acc\">las visitas que autoriza la propia persona que vive en la residencia</span>.", "hold": 4.2},
+    {"type": "data", "kick": "Esas horas se reparten en", "num": "3", "cap": "franjas horarias, <b>a la mañana, a la tarde y a la noche</b>.", "hold": 3.0},
+    {"type": "list", "kick": "La reglamentación también indica que los horarios deben", "items": ["Estar expuestos en un lugar visible de la residencia", "Notificarse por escrito al momento del ingreso"], "hold": 4.2},
+    {"type": "statement", "html": "<span class=\"dim\">Es un buen dato para conversar con la residencia</span> <span class=\"acc\">sobre los horarios que mejor le quedan a tu familia</span>.", "hold": 3.8},
+    {"type": "end", "s": "Guardalo para la próxima visita."}
+  ]
+}

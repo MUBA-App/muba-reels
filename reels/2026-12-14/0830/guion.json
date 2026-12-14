@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-14_costos-por-rubro",
+  "filename": "MUBA_reel_2026-12-14_costos_por_rubro",
+  "angulo": "dueños",
+  "theme": "claro",
+  "source": "Fuente: INDEC, Índice de precios al consumidor de octubre de 2026, variación acumulada desde diciembre de 2025, total nacional. Informe del 12/11/2026, el último publicado al 14/12/2026.",
+  "slides": [
+    {"type": "data", "kick": "Si dirigís una residencia geriátrica", "num": "41,3%", "cap": "subió entre enero y octubre de 2026 el rubro <b>vivienda, agua, electricidad, gas y otros combustibles</b>.", "hold": 3.8},
+    {"type": "data", "kick": "En esos mismos diez meses, los alimentos y las bebidas no alcohólicas subieron", "num": "27,0%", "cap": "según el <b>índice de precios al consumidor del INDEC</b>.", "hold": 3.0},
+    {"type": "data", "kick": "El rubro salud subió", "num": "27,3%", "cap": "y el nivel general de precios subió <b>26,3%</b>.", "hold": 3.0},
+    {"type": "statement", "html": "¿Sabés cuánto pesa hoy <span class=\"acc\">cada uno de esos rubros</span> en los costos de tu residencia?", "hold": 3.4},
+    {"type": "statement", "html": "<span class=\"dim\">Cuando las facturas y las compras se anotan en planillas separadas,</span> <span class=\"acc\">esa cuenta se arma a mano cada mes</span>.", "hold": 4.0},
+    {"type": "statement", "kick": "Gestión de residencias geriátricas, en desarrollo", "html": "Estamos construyendo MUBA GCS <span class=\"acc\">junto a dueños de residencias</span>. <span class=\"dim\">Buscamos las primeras diez.</span>", "hold": 3.8},
+    {"type": "end", "s": "Comentá COSTOS y te escribimos."}
+  ]
+}
