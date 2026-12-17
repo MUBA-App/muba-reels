@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-17_diez-dias-altas-y-bajas",
+  "filename": "MUBA_reel_2026-12-17_diez_dias_altas_y_bajas",
+  "angulo": "dueños",
+  "theme": "oscuro",
+  "source": "Fuente: Decreto 1190/12 de la Provincia de Buenos Aires, Anexo Único, artículos 9 y 12, reglamentario de la Ley 14.263, consultado el 17/12/2026. Las cifras por año son un cálculo de MUBA sobre la frecuencia semanal del artículo 9.",
+  "slides": [
+    {"type": "data", "kick": "Si dirigís una residencia en la provincia de Buenos Aires", "num": "10 días", "cap": "es el plazo que fija la reglamentación para que <b>cada alta y cada baja</b> de la nómina quede notificada al Registro.", "hold": 3.8},
+    {"type": "statement", "src": true, "html": "Lo prevé el Decreto 1190/12, que reglamenta la Ley 14.263 y se refiere al <span class=\"acc\">Registro Único y Obligatorio de Establecimientos Geriátricos</span> de la Provincia.", "hold": 4.2},
+    {"type": "data", "kick": "Para las residencias de categoría A, la misma reglamentación prevé una actualización semanal de cada historia clínica, que suma", "num": "52", "cap": "actualizaciones <b>por residente por año</b>.", "hold": 3.8},
+    {"type": "data", "kick": "En una residencia con sus 40 plazas ocupadas, esa frecuencia semanal suma", "num": "2.080", "cap": "actualizaciones de historias clínicas <b>en un año</b>.", "hold": 3.2},
+    {"type": "statement", "html": "¿Cuánto tarda hoy tu equipo en reunir <span class=\"acc\">las altas y las bajas del mes</span>?", "hold": 3.2},
+    {"type": "statement", "html": "<span class=\"dim\">Cuando la nómina está en un cuaderno y las historias clínicas en carpetas,</span> <span class=\"acc\">cada plazo se sigue a mano</span>.", "hold": 3.8},
+    {"type": "statement", "kick": "Gestión de residencias geriátricas, en desarrollo", "html": "Estamos construyendo MUBA GCS <span class=\"acc\">junto a dueños de residencias</span> <span class=\"dim\">y buscamos las primeras diez.</span>", "hold": 3.8},
+    {"type": "end", "s": "Comentá REGISTRO y te escribimos."}
+  ]
+}

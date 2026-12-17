@@ -1,0 +1,15 @@
+{
+  "slug": "2026-12-17_mujeres-de-75-que-viven-solas",
+  "filename": "MUBA_reel_2026-12-17_mujeres_de_75_que_viven_solas",
+  "angulo": "sector",
+  "theme": "claro",
+  "source": "Fuente: INDEC, Dosier estadístico de personas mayores, octubre de 2026, gráfico 1.4, sobre la EPH total urbano del tercer trimestre de 2025. El dato de los varones de 75 años y más que viven solos tiene un coeficiente de variación de entre 10% y 20%. La diferencia en puntos es un cálculo de MUBA.",
+  "slides": [
+    {"type": "data", "kick": "Si dirigís una residencia, este dato habla de quienes todavía viven en su casa", "num": "37,1%", "cap": "de las mujeres de 75 años y más <b>vive sola</b> en la Argentina urbana.", "hold": 4.0},
+    {"type": "data", "kick": "Entre los varones de la misma edad, vive solo el", "num": "23,4%", "cap": "y el <b>43,8%</b> vive con otras personas en hogares donde todos tienen 60 años o más.", "hold": 4.0},
+    {"type": "data", "kick": "Entre los 60 y los 74 años, vive sola el", "num": "20,9%", "cap": "de las mujeres y vive solo el <b>16,0%</b> de los varones.", "hold": 3.8},
+    {"type": "statement", "html": "Entre las mujeres de 75 años y más, vivir sola es <span class=\"acc\">16 puntos porcentuales más frecuente</span> que entre las de 60 a 74.", "hold": 4.4},
+    {"type": "statement", "html": "¿Lo ves reflejado en <span class=\"acc\">las consultas que llegan a tu residencia</span>?", "hold": 3.6},
+    {"type": "end", "s": "Mandáselo a un colega del sector."}
+  ]
+}

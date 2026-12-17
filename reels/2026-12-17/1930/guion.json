@@ -1,0 +1,15 @@
+{
+  "slug": "2026-12-17_tres-documentos-para-el-ingreso",
+  "filename": "MUBA_reel_2026-12-17_tres_documentos_para_el_ingreso",
+  "angulo": "familias",
+  "theme": "oscuro",
+  "source": "Fuente: Decreto 1190/12 de la Provincia de Buenos Aires, Anexo Único, artículo 8, y Ley 14.263, artículo 8, consultados el 17/12/2026.",
+  "slides": [
+    {"type": "data", "kick": "Si buscás una residencia en la provincia de Buenos Aires", "num": "3", "cap": "copias pide <b>la reglamentación bonaerense</b> al momento del ingreso.", "hold": 3.6},
+    {"type": "list", "kick": "El Decreto 1190/12, que reglamenta la Ley 14.263, pide copia de", "items": ["El DNI", "La historia clínica actualizada", "El carnet de la obra social o la documentación que lo reemplace"], "hold": 4.6},
+    {"type": "statement", "src": true, "html": "Cuando la persona que ingresa es plenamente capaz, <span class=\"acc\">la inscripción la firma ella misma</span>.", "hold": 3.6},
+    {"type": "list", "kick": "Una vez registrado el ingreso, la Ley 14.263 prevé que la residencia entregue documentación con", "items": ["Los datos del establecimiento", "Las condiciones de habilitación", "Las prestaciones que brinda", "Las pautas mínimas de convivencia"], "hold": 5.0},
+    {"type": "statement", "html": "<span class=\"dim\">Tener esos papeles preparados de antemano</span> <span class=\"acc\">permite llegar al ingreso con todo reunido</span>.", "hold": 3.6},
+    {"type": "end", "s": "Guardalo para cuando lo necesites."}
+  ]
+}
