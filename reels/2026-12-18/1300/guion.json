@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-18_haber-minimo-de-diciembre",
+  "filename": "MUBA_reel_2026-12-18_haber_minimo_de_diciembre",
+  "angulo": "sector",
+  "theme": "oscuro",
+  "source": "Fuente: ANSES, Resolución 327/2026 (Boletín Oficial del 1/12/2026) y Decreto 1432/2026 (Boletín Oficial del 30/11/2026), haberes de diciembre de 2026. La relación entre el haber máximo y el mínimo es un cálculo de MUBA.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Para quien dirige una residencia, este es el piso de los haberes jubilatorios",
+      "num": "$453.796,70",
+      "cap": "es el <b>haber mínimo</b> que fijó la ANSES para diciembre de 2026.",
+      "hold": 4.0
+    },
+    {
+      "type": "data",
+      "kick": "Con el bono de $70.000 del Decreto 1432/2026, el haber mínimo de diciembre llega a",
+      "num": "$523.796,70",
+      "cap": "<b>sin contar el medio aguinaldo</b>.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Los haberes surgen de la Resolución 327/2026 de la ANSES, publicada en el Boletín Oficial el 1 de diciembre, con una movilidad de <span class=\"acc\">2,17%</span>.",
+      "hold": 4.4
+    },
+    {
+      "type": "data",
+      "kick": "El haber máximo del mismo mes es de",
+      "num": "$3.053.622,04",
+      "cap": "que equivale a <b>6,7 haberes mínimos</b>.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "¿Qué parte de la cuota de tu residencia <span class=\"acc\">se paga con el haber</span> y qué parte aporta la familia?",
+      "hold": 4.0
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a un colega del sector."
+    }
+  ]
+}

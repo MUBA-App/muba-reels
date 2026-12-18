@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-18_nueve-derechos-en-la-provincia",
+  "filename": "MUBA_reel_2026-12-18_nueve_derechos_en_la_provincia",
+  "angulo": "familias",
+  "theme": "claro",
+  "source": "Fuente: Ley 14.263 de la Provincia de Buenos Aires, artículo 5, incisos a) a i), sancionada el 13/4/2011 y consultada el 18/12/2026.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si acompañás a alguien en una residencia de la provincia de Buenos Aires",
+      "num": "9",
+      "cap": "derechos les reconoce <b>la Ley 14.263</b> a las personas mayores alojadas.",
+      "hold": 3.8
+    },
+    {
+      "type": "list",
+      "kick": "El artículo 5 de la ley incluye el derecho a",
+      "items": [
+        "Recibir visitas, con el horario de descanso como única restricción",
+        "Mantener los vínculos afectivos, familiares y sociales",
+        "Entrar y salir libremente, respetando las pautas de convivencia",
+        "Elegir un médico de cabecera a su costo"
+      ],
+      "hold": 5.6
+    },
+    {
+      "type": "list",
+      "kick": "La misma lista también nombra",
+      "items": [
+        "La comunicación y la información permanente",
+        "La intimidad y la reserva de los datos personales",
+        "La continuidad de las prestaciones",
+        "La no discriminación",
+        "Ser escuchados al presentar un reclamo"
+      ],
+      "hold": 5.6
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "<span class=\"dim\">Conocer esa lista de antemano</span> <span class=\"acc\">ayuda a conversar con la residencia sobre el día a día</span>.",
+      "hold": 3.8
+    },
+    {
+      "type": "end",
+      "s": "Guardalo para cuando lo necesites."
+    }
+  ]
+}

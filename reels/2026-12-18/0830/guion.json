@@ -1,0 +1,56 @@
+{
+  "slug": "2026-12-18_cuota-cobrada-un-mes-tarde",
+  "filename": "MUBA_reel_2026-12-18_cuota_cobrada_un_mes_tarde",
+  "angulo": "dueños",
+  "theme": "claro",
+  "source": "Fuente: INDEC, Índice de precios al consumidor de noviembre de 2026, informe del 15/12/2026, nivel general de la región GBA (1,8%) y total nacional (1,5%). Los montos son un cálculo de MUBA sobre una cuota de ejemplo de $2.000.000 y 30 plazas.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si dirigís una residencia en el Gran Buenos Aires",
+      "num": "1,8%",
+      "cap": "subieron los precios del Gran Buenos Aires <b>en noviembre</b>, según el INDEC.",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "El dato sale del IPC de noviembre de 2026, que el INDEC publicó el 15 de diciembre, y en el total del país la suba fue de <span class=\"acc\">1,5%</span>.",
+      "hold": 4.2
+    },
+    {
+      "type": "data",
+      "kick": "Sobre una cuota de ejemplo de $2.000.000, la suba de noviembre equivale a",
+      "num": "$36.000",
+      "cap": "que hubo que sumarle para comprar lo mismo <b>un mes después</b>.",
+      "hold": 4.0
+    },
+    {
+      "type": "data",
+      "kick": "Si las 30 cuotas de una residencia se hubieran cobrado con un mes de demora, la diferencia habría sido de",
+      "num": "$1.080.000",
+      "cap": "<b>en un solo mes</b>.",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "html": "¿Sabés hoy <span class=\"acc\">cuántas cuotas de este mes</span> todavía no se cobraron?",
+      "hold": 3.2
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Cuando los cobros se siguen en una planilla y en el chat con cada familia,</span> <span class=\"acc\">esa cuenta se arma a mano</span>.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "kick": "Gestión de residencias geriátricas, en desarrollo",
+      "html": "Estamos construyendo MUBA GCS <span class=\"acc\">junto a dueños de residencias</span> <span class=\"dim\">y buscamos las primeras diez.</span>",
+      "hold": 3.8
+    },
+    {
+      "type": "end",
+      "s": "Comentá COBROS y te escribimos."
+    }
+  ]
+}
