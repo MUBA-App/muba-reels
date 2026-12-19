@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-19_doce-horas-entre-turnos",
+  "filename": "MUBA_reel_2026-12-19_doce_horas_entre_turnos",
+  "angulo": "dueños",
+  "theme": "oscuro",
+  "source": "Fuente: Ley 20.744 de Contrato de Trabajo (texto ordenado en 1976), artículo 197, último párrafo, texto vigente consultado el 19/12/2026. Los horarios de ejemplo son un cálculo de MUBA.",
+  "slides": [
+    {"type": "data", "kick": "Si armás la grilla de turnos de una residencia", "num": "12 horas", "cap": "tienen que pasar, como mínimo, <b>entre el final de una jornada y el comienzo de la siguiente</b>.", "hold": 3.6},
+    {"type": "statement", "src": true, "html": "Esa pausa figura en <span class=\"acc\">el artículo 197 de la Ley de Contrato de Trabajo</span>, <span class=\"dim\">dentro del capítulo sobre la jornada.</span>", "hold": 3.8},
+    {"type": "data", "kick": "Quien termina el turno de la tarde a las 22 puede volver a tomar un turno desde las", "num": "10:00", "cap": "<b>del día siguiente</b>.", "hold": 3.4},
+    {"type": "data", "kick": "Quien sale de la guardia de la noche a las 6 puede empezar su próximo turno desde las", "num": "18:00", "cap": "<b>de ese mismo día</b>.", "hold": 3.4},
+    {"type": "statement", "html": "¿Cuántos cambios de turno de esta semana <span class=\"acc\">se arreglaron por WhatsApp</span>?", "hold": 3.4},
+    {"type": "statement", "html": "<span class=\"dim\">Cuando un cambio se arregla por mensaje un sábado,</span> <span class=\"acc\">la cuenta de las 12 horas se hace de memoria</span>.", "hold": 3.8},
+    {"type": "statement", "kick": "Gestión de residencias geriátricas, en desarrollo", "html": "MUBA GCS se está armando <span class=\"acc\">junto a dueños de residencias</span> <span class=\"dim\">y buscamos las primeras diez.</span>", "hold": 3.8},
+    {"type": "end", "s": "Comentá TURNOS y te escribimos."}
+  ]
+}

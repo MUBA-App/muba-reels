@@ -1,0 +1,14 @@
+{
+  "slug": "2026-12-19_energia-de-emergencia",
+  "filename": "MUBA_reel_2026-12-19_energia_de_emergencia",
+  "angulo": "familias",
+  "theme": "oscuro",
+  "source": "Fuente: Ley 5670 de la Ciudad de Buenos Aires, artículo 40, texto original (Boletín Oficial del 13/12/2016), consultada el 19/12/2026.",
+  "slides": [
+    {"type": "data", "kick": "Si acompañás a alguien en una residencia de la Ciudad de Buenos Aires", "num": "3", "cap": "usos de la electricidad tienen que seguir funcionando <b>cuando se corta la luz</b>, según la ley porteña.", "hold": 4.2},
+    {"type": "list", "kick": "El sistema alternativo de energía tiene que garantizar, como mínimo", "items": ["Los medios de elevación", "Los aparatos eléctricos que se usan como soporte vital", "La refrigeración de los alimentos y de la medicación"], "hold": 5.6},
+    {"type": "statement", "src": true, "html": "Lo pide <span class=\"acc\">el artículo 40 de la Ley 5670</span>, <span class=\"dim\">que regula los establecimientos para personas mayores de la Ciudad.</span>", "hold": 4.2},
+    {"type": "statement", "html": "<span class=\"dim\">En verano, preguntar cómo se prepara el lugar para un corte</span> <span class=\"acc\">es una conversación más con la residencia</span>.", "hold": 4.4},
+    {"type": "end", "s": "Mandáselo a quien esté buscando una residencia."}
+  ]
+}

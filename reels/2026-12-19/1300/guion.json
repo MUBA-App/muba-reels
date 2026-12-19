@@ -1,0 +1,15 @@
+{
+  "slug": "2026-12-19_salud-autopercibida",
+  "filename": "MUBA_reel_2026-12-19_salud_autopercibida",
+  "angulo": "sector",
+  "theme": "claro",
+  "source": "Fuente: INDEC, Dosier estadístico de personas mayores, octubre de 2026, gráfico 3.4, con datos de la ENCoPraC 2022 para 31 aglomerados urbanos. La diferencia en puntos es un cálculo de MUBA.",
+  "slides": [
+    {"type": "data", "kick": "Para quien dirige una residencia, un dato sobre cómo dicen sentirse las personas mayores", "num": "63,4%", "cap": "de los varones de 60 años y más consideraba que su estado de salud era <b>bueno o muy bueno</b>.", "hold": 4.4},
+    {"type": "data", "kick": "Entre las mujeres de la misma edad, la proporción que dijo lo mismo fue de", "num": "57,5%", "cap": "es decir, <b>5,9 puntos menos</b> que entre los varones.", "hold": 4.2},
+    {"type": "statement", "src": true, "html": "El dato surge de una encuesta de 2022 en 31 aglomerados urbanos, <span class=\"dim\">y el INDEC lo publicó en su Dosier de personas mayores de</span> <span class=\"acc\">octubre de 2026</span>.", "hold": 4.6},
+    {"type": "statement", "html": "<span class=\"dim\">En los dos grupos, más de la mitad dijo sentirse bien de salud,</span> <span class=\"acc\">y esa mirada propia también es información</span>.", "hold": 4.2},
+    {"type": "statement", "html": "¿En tu residencia queda anotado <span class=\"acc\">cómo dice sentirse cada persona</span>, además de lo que marcan los controles?", "hold": 4.2},
+    {"type": "end", "s": "Mandáselo a un colega del sector."}
+  ]
+}
