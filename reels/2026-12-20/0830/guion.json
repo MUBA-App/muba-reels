@@ -1,0 +1,59 @@
+{
+  "slug": "2026-12-20_copia-historia-clinica",
+  "filename": "MUBA_reel_2026-12-20_copia_historia_clinica",
+  "angulo": "dueños",
+  "theme": "claro",
+  "source": "Fuente: Ley 26.529 de derechos del paciente (Boletín Oficial del 20/11/2009), artículos 14, 18 y 19, texto actualizado consultado el 20/12/2026.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si en tu residencia alguien pide la copia de su historia clínica",
+      "num": "48 horas",
+      "cap": "es el plazo que fija la ley para <b>entregarla</b>, salvo caso de emergencia.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "El plazo figura en <span class=\"acc\">el artículo 14 de la Ley 26.529</span>, <span class=\"dim\">que reconoce a cada persona como titular de su historia clínica.</span>",
+      "hold": 3.8
+    },
+    {
+      "type": "list",
+      "kick": "Según el artículo 19, también pueden pedirla",
+      "items": [
+        "El representante legal",
+        "El cónyuge, el conviviente y los herederos forzosos, con autorización del paciente salvo que no pueda darla",
+        "Los profesionales de la salud, con autorización expresa"
+      ],
+      "hold": 5.6
+    },
+    {
+      "type": "data",
+      "kick": "La misma ley pide guardar cada historia clínica durante un mínimo de",
+      "num": "10 años",
+      "cap": "contados desde <b>la última actuación registrada</b>.",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "html": "¿Cuánto tardás hoy en reunir <span class=\"acc\">la historia completa de un residente</span> cuando te la piden?",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Cuando las evoluciones están en una carpeta y la medicación en una planilla,</span> <span class=\"acc\">parte de las 48 horas se puede ir en juntar papeles</span>.",
+      "hold": 4.0
+    },
+    {
+      "type": "statement",
+      "kick": "Gestión de residencias geriátricas, en desarrollo",
+      "html": "MUBA GCS se está construyendo <span class=\"acc\">junto a dueños de residencias</span>, <span class=\"dim\">y todavía buscamos las primeras diez.</span>",
+      "hold": 3.8
+    },
+    {
+      "type": "end",
+      "s": "Comentá HISTORIAS y te escribimos."
+    }
+  ]
+}

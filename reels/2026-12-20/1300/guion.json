@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-20_personas-de-cien-anios",
+  "filename": "MUBA_reel_2026-12-20_personas_de_cien_anios",
+  "angulo": "sector",
+  "theme": "oscuro",
+  "source": "Fuente: INDEC, Censo 2022, resultados definitivos, cuadro 4 de población por edad (noviembre de 2023), y Censo 2010, resultados definitivos, cuadro P2. Los porcentajes son un cálculo de MUBA.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Un dato para quien dirige una residencia en la Argentina",
+      "num": "6.293",
+      "cap": "personas de <b>100 años y más</b> contó el Censo 2022 en todo el país.",
+      "hold": 4.0
+    },
+    {
+      "type": "data",
+      "kick": "En el Censo 2010, las personas de 100 años y más eran",
+      "num": "3.487",
+      "cap": "de modo que entre un censo y el otro <b>aumentaron 80,5%</b>.",
+      "hold": 4.2
+    },
+    {
+      "type": "data",
+      "kick": "De las 6.293 personas centenarias de 2022, eran mujeres",
+      "num": "4.884",
+      "cap": "es decir, <b>casi 8 de cada 10</b>.",
+      "hold": 4.0
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Las cantidades surgen de <span class=\"acc\">los resultados definitivos de los censos del INDEC</span>, <span class=\"dim\">y los porcentajes son un cálculo de MUBA sobre esos cuadros.</span>",
+      "hold": 4.4
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Con más personas que llegan a los 100 años,</span> <span class=\"acc\">las estadías largas pasan a ser parte de la planificación de una residencia</span>.",
+      "hold": 4.2
+    },
+    {
+      "type": "statement",
+      "html": "¿Cuántas personas de más de 95 años <span class=\"acc\">viven hoy en tu residencia</span>?",
+      "hold": 3.4
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a un colega del sector."
+    }
+  ]
+}
