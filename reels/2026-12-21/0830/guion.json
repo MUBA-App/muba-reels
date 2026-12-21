@@ -1,0 +1,56 @@
+{
+  "slug": "2026-12-21_horas-extra",
+  "filename": "MUBA_reel_2026-12-21_horas_extra",
+  "angulo": "dueños",
+  "theme": "oscuro",
+  "source": "Fuente: Ley 20.744 de Contrato de Trabajo, artículo 201, texto vigente consultado el 21/12/2026, que la Ley 27.802 (Boletín Oficial del 6/3/2026) no modificó. El ejemplo de 12 horas es un cálculo de MUBA.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si en tu residencia alguien se queda después de su horario",
+      "num": "50% más",
+      "cap": "cuesta cada <b>hora extra</b> trabajada en un día común.",
+      "hold": 3.6
+    },
+    {
+      "type": "data",
+      "kick": "Si la hora extra cae un sábado después de las 13, un domingo o un feriado, el recargo es de",
+      "num": "100%",
+      "cap": "es decir que esa hora <b>se paga doble</b>.",
+      "hold": 4.2
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Los dos recargos figuran en <span class=\"acc\">el artículo 201 de la Ley de Contrato de Trabajo</span>, <span class=\"dim\">que la Ley 27.802 de este año no modificó.</span>",
+      "hold": 4.0
+    },
+    {
+      "type": "data",
+      "kick": "Cubrir 6 horas un domingo con horas extra equivale a pagar",
+      "num": "12 horas",
+      "cap": "al valor de <b>la hora habitual</b>, según un cálculo de MUBA sobre ese artículo.",
+      "hold": 4.2
+    },
+    {
+      "type": "statement",
+      "html": "¿Cuántas horas extra pagaste el mes pasado, y <span class=\"acc\">cuántas fueron de fin de semana</span>?",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Cuando los cambios de turno se arreglan por WhatsApp y se anotan en una planilla,</span> <span class=\"acc\">esa cuenta recién aparece con la liquidación</span>.",
+      "hold": 4.0
+    },
+    {
+      "type": "statement",
+      "kick": "Gestión de residencias geriátricas, en desarrollo",
+      "html": "Buscamos las primeras diez residencias para construir MUBA GCS <span class=\"acc\">junto a sus dueños</span>.",
+      "hold": 3.6
+    },
+    {
+      "type": "end",
+      "s": "Comentá HORAS y te escribimos."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-21_nacimientos",
+  "filename": "MUBA_reel_2026-12-21_nacimientos",
+  "angulo": "sector",
+  "theme": "claro",
+  "source": "Fuente: Ministerio de Salud de la Nación, Dirección de Estadísticas e Información en Salud, Estadísticas vitales, Serie 5, números 59 (2015) y 68 (2024), y Síntesis estadística 10 (2023), consultado el 21/12/2026. Los porcentajes son un cálculo de MUBA.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Un dato para quien dirige una residencia en la Argentina",
+      "num": "413.135",
+      "cap": "nacimientos se registraron en el país <b>en todo 2024</b>.",
+      "hold": 3.8
+    },
+    {
+      "type": "data",
+      "kick": "En 2015, los nacimientos registrados habían sido",
+      "num": "770.040",
+      "cap": "de modo que en nueve años <b>bajaron 46%</b>.",
+      "hold": 4.0
+    },
+    {
+      "type": "data",
+      "kick": "Solo entre 2023 y 2024, la baja fue de",
+      "num": "10,4%",
+      "cap": "porque se pasó de <b>460.902</b> a 413.135 nacimientos.",
+      "hold": 4.0
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Las cantidades surgen de <span class=\"acc\">las estadísticas vitales del Ministerio de Salud de la Nación</span>, <span class=\"dim\">y los porcentajes son un cálculo de MUBA.</span>",
+      "hold": 4.2
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Con familias más chicas,</span> <span class=\"acc\">el acompañamiento de una persona mayor se reparte entre menos hijos y nietos</span>.",
+      "hold": 4.2
+    },
+    {
+      "type": "statement",
+      "html": "¿Cuántos familiares acompañan hoy <span class=\"acc\">a cada persona que vive en tu residencia</span>?",
+      "hold": 3.4
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a un colega del sector."
+    }
+  ]
+}

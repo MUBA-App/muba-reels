@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-21_decision-de-ingreso",
+  "filename": "MUBA_reel_2026-12-21_decision_de_ingreso",
+  "angulo": "familias",
+  "theme": "oscuro",
+  "source": "Fuente: Ley 5670 de la Ciudad de Buenos Aires, artículo 5, incisos a) y b), y artículo 29 del texto publicado en el Boletín Oficial del 13/12/2016, consultado el 21/12/2026.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si buscás una residencia en la Ciudad de Buenos Aires para un familiar",
+      "num": "1 decisión",
+      "cap": "alcanza para autorizar el ingreso, y es <b>la de la propia persona mayor</b>.",
+      "hold": 4.0
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "La Ley 5670 de la Ciudad dice que <span class=\"acc\">la decisión expresa de la persona mayor</span> <span class=\"dim\">debe ser suficiente para autorizar su ingreso.</span>",
+      "hold": 4.0
+    },
+    {
+      "type": "list",
+      "kick": "El artículo 5 le reconoce, entre otros, el derecho a",
+      "items": [
+        "Decidir su ingreso o su egreso de la institución",
+        "Que le pidan su consentimiento informado al momento de ingresar",
+        "Circular libremente dentro y fuera de la institución, salvo orden judicial o médica expresa"
+      ],
+      "hold": 5.2
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">El artículo 29 agrega que</span> <span class=\"acc\">ese consentimiento tiene que constar por escrito</span> <span class=\"dim\">en el Libro de Registro de Residentes.</span>",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Según ese artículo, solo puede reemplazarlo el de un familiar o persona a cargo</span> <span class=\"acc\">cuando hay una declaración de incapacidad</span>.",
+      "hold": 4.0
+    },
+    {
+      "type": "statement",
+      "html": "Por eso conviene que la persona <span class=\"acc\">recorra la residencia y haga sus propias preguntas</span> antes de decidir.",
+      "hold": 3.6
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a quien esté buscando una residencia."
+    }
+  ]
+}
