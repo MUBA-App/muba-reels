@@ -1,0 +1,56 @@
+{
+  "slug": "2026-12-23_plazo-de-sueldos",
+  "filename": "MUBA_reel_2026-12-23_plazo_de_sueldos",
+  "angulo": "dueños",
+  "theme": "claro",
+  "source": "Fuente: Ley 20.744 de Contrato de Trabajo, artículos 126 y 128, texto vigente consultado el 23/12/2026, que la Ley 27.802 (Boletín Oficial del 6/3/2026) no modificó. La cuenta de 14 vencimientos es un cálculo de MUBA sobre los 12 sueldos y las 2 cuotas del aguinaldo del artículo 122.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si pagás sueldos mensuales en tu residencia, el plazo máximo es de",
+      "num": "4 días",
+      "cap": "<b>hábiles</b> después de terminado el mes.",
+      "hold": 3.6
+    },
+    {
+      "type": "data",
+      "kick": "Para el personal que cobra por semana, el plazo máximo es de",
+      "num": "3 días",
+      "cap": "<b>hábiles</b> después de terminada la semana.",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Los dos plazos figuran en <span class=\"acc\">el artículo 128 de la Ley de Contrato de Trabajo</span>, <span class=\"dim\">que la Ley 27.802 de este año no modificó.</span>",
+      "hold": 4.0
+    },
+    {
+      "type": "data",
+      "kick": "Entre los 12 sueldos y las 2 cuotas del aguinaldo, una residencia con personal mensualizado tiene por año",
+      "num": "14",
+      "cap": "<b>vencimientos de pago</b> al personal, según un cálculo de MUBA.",
+      "hold": 4.2
+    },
+    {
+      "type": "statement",
+      "html": "¿Qué día del mes cobrás la mayoría de las cuotas, y <span class=\"acc\">qué día pagás los sueldos</span>?",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Cuando los cobros se siguen en una planilla y los sueldos en otra,</span> <span class=\"acc\">la distancia entre las dos fechas se ve recién en el banco</span>.",
+      "hold": 4.0
+    },
+    {
+      "type": "statement",
+      "kick": "Gestión de residencias geriátricas, en desarrollo",
+      "html": "Estamos construyendo MUBA GCS <span class=\"acc\">junto a dueños de residencias</span>, <span class=\"dim\">y buscamos las primeras diez.</span>",
+      "hold": 3.6
+    },
+    {
+      "type": "end",
+      "s": "Comentá SUELDOS y te escribimos."
+    }
+  ]
+}

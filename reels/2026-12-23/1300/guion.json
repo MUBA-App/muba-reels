@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-23_edad-mediana",
+  "filename": "MUBA_reel_2026-12-23_edad_mediana",
+  "angulo": "sector",
+  "theme": "oscuro",
+  "source": "Fuente: INDEC, Censo 2022, resultados definitivos, cuadro 6 e informe de indicadores demográficos por sexo y edad (noviembre de 2023), calculado sobre la población en viviendas particulares. Consultado el 23/12/2026.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si dirigís una residencia, mirá la edad que divide en dos mitades a la población de la Argentina",
+      "num": "32 años",
+      "cap": "es la <b>edad mediana</b> del país en el Censo 2022.",
+      "hold": 4.0
+    },
+    {
+      "type": "data",
+      "kick": "En el Censo 2010 la edad mediana era de",
+      "num": "30 años",
+      "cap": "y en el censo de 1914 era de <b>20 años</b>.",
+      "hold": 3.6
+    },
+    {
+      "type": "data",
+      "kick": "En la Ciudad de Buenos Aires llega a",
+      "num": "39 años",
+      "cap": "la más alta del país, y en Misiones es de <b>28 años</b>, la más baja.",
+      "hold": 4.2
+    },
+    {
+      "type": "data",
+      "kick": "En la provincia de Buenos Aires es de",
+      "num": "33 años",
+      "cap": "un año más que la del <b>total del país</b>.",
+      "hold": 3.2
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "<span class=\"dim\">Son resultados definitivos del Censo 2022 del INDEC,</span> <span class=\"acc\">calculados sobre la población en viviendas particulares</span>.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "¿Tenías presente la edad mediana de <span class=\"acc\">la zona donde está tu residencia</span>?",
+      "hold": 3.4
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a un colega del sector."
+    }
+  ]
+}

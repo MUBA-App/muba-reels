@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-23_ropa-de-cama",
+  "filename": "MUBA_reel_2026-12-23_ropa_de_cama",
+  "angulo": "familias",
+  "theme": "claro",
+  "source": "Fuente: Decreto 1190/12 de la Provincia de Buenos Aires, Anexo Único, artículo 10, categoría A, reglamentario de la Ley 14.263, consultado el 23/12/2026.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si buscás una residencia en la provincia de Buenos Aires, la ropa de cama se cambia como mínimo",
+      "num": "2 veces",
+      "cap": "<b>por semana</b>, según la reglamentación provincial.",
+      "hold": 4.0
+    },
+    {
+      "type": "statement",
+      "html": "La ropa de cama y de tocador es <span class=\"acc\">de uso individual</span>, <span class=\"dim\">y se cambia, con lavado y planchado previos, cada vez que la va a usar otra persona.</span>",
+      "hold": 4.4
+    },
+    {
+      "type": "data",
+      "kick": "Para la habilitación, la norma pide por cada cama",
+      "num": "3 juegos",
+      "cap": "completos de <b>sábanas</b>, además de 3 frazadas y 3 toallas chicas, entre otros elementos.",
+      "hold": 4.2
+    },
+    {
+      "type": "data",
+      "kick": "La misma norma pide que cada cama cuente con",
+      "num": "1",
+      "cap": "<b>sistema de llamado</b> independiente.",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Figura en <span class=\"acc\">el artículo 10 del Anexo del Decreto 1190/12</span>, <span class=\"dim\">que reglamenta la Ley 14.263 de la Provincia.</span>",
+      "hold": 4.0
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Son detalles que se pueden mirar y preguntar</span> <span class=\"acc\">en la primera visita a una residencia</span>.",
+      "hold": 3.4
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a quien esté buscando una residencia."
+    }
+  ]
+}
