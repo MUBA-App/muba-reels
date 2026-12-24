@@ -1,0 +1,13 @@
+Quien asienta una queja en el libro de una residencia de la provincia de Buenos Aires deja 4 datos, que son nombre y apellido, DNI, teléfono y domicilio.
+
+La Ley 14.263 establece en su artículo 17 que todo establecimiento geriátrico cuenta con un libro de quejas. El Anexo del Decreto 1190/12, que la reglamenta, agrega que sus hojas van numeradas correlativamente, selladas y rubricadas por la autoridad de aplicación, y que el libro se ubica en el ambiente de ingreso y egreso, a disposición de residentes, familiares y visitantes. En ese mismo ambiente se coloca la habilitación, a una altura no mayor de 2 metros.
+
+La lectura de gestión es que cada observación queda con un nombre y un teléfono al lado, de modo que se puede contestar. Para que eso ocurra, alguien del equipo tiene que leer el libro con una frecuencia definida, porque de otro modo el seguimiento depende de la memoria.
+
+Estamos construyendo MUBA GCS junto a dueños de residencias, y buscamos las primeras diez.
+
+Fuente: Ley 14.263, artículo 17, y Decreto 1190/12 de la Provincia, Anexo Único, artículos 11 y 17, consultados el 24/12/2026.
+
+¿Quién lee el libro de quejas en su institución, y cada cuánto?
+
+#ResidenciasGeriátricas #GestiónDeSalud #ProvinciaDeBuenosAires

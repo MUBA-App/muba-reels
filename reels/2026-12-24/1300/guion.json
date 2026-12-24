@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-24_consulta-profesional",
+  "filename": "MUBA_reel_2026-12-24_consulta_profesional",
+  "angulo": "sector",
+  "theme": "claro",
+  "source": "Fuente: INDEC, Dosier estadístico de personas mayores 2026 (octubre de 2026), gráfico 3.5, con datos de la ENCoPraC 2022 en 31 aglomerados urbanos.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "En las ciudades de la Argentina, entre las personas de 60 años y más",
+      "num": "14,8%",
+      "cap": "consultó en un año a un profesional por <b>angustia, relaciones personales o depresión</b>.",
+      "hold": 4.2
+    },
+    {
+      "type": "data",
+      "kick": "Entre las mujeres de 60 años y más, la proporción fue de",
+      "num": "19,6%",
+      "cap": "es decir, casi <b>2 de cada 10</b>.",
+      "hold": 3.4
+    },
+    {
+      "type": "data",
+      "kick": "Entre los varones de 60 años y más, la proporción fue de",
+      "num": "9,4%",
+      "cap": "que es <b>menos de la mitad</b> que entre las mujeres.",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "El dato surge de <span class=\"acc\">una encuesta del INDEC de 2022</span>, <span class=\"dim\">y pregunta por las consultas de los últimos 12 meses.</span>",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Es un dato para compartir con</span> <span class=\"acc\">el equipo profesional de tu residencia</span>.",
+      "hold": 3.4
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a un colega del sector."
+    }
+  ]
+}

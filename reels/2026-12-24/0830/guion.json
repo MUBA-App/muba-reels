@@ -1,0 +1,59 @@
+{
+  "slug": "2026-12-24_libro-de-quejas",
+  "filename": "MUBA_reel_2026-12-24_libro_de_quejas",
+  "angulo": "dueños",
+  "theme": "oscuro",
+  "source": "Fuente: Ley 14.263 de la Provincia de Buenos Aires, artículo 17, y Decreto 1190/12, Anexo Único, artículos 11 y 17, consultados el 24/12/2026.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si dirigís una residencia en la provincia de Buenos Aires, quien asienta una queja en el libro deja",
+      "num": "4 datos",
+      "cap": "que son <b>nombre y apellido, DNI, teléfono y domicilio</b>.",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "html": "El libro de quejas tiene <span class=\"acc\">hojas numeradas correlativamente</span>, <span class=\"dim\">selladas y rubricadas por la autoridad de aplicación.</span>",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "html": "Se ubica en <span class=\"acc\">el ambiente de ingreso y egreso</span>, <span class=\"dim\">a disposición de los residentes, de sus familiares y de los demás visitantes.</span>",
+      "hold": 3.6
+    },
+    {
+      "type": "data",
+      "kick": "En ese mismo ambiente, la habilitación se coloca en un lugar visible y a una altura no mayor de",
+      "num": "2 metros",
+      "cap": "según el <b>artículo 11</b> de la reglamentación.",
+      "hold": 3.2
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Lo establecen <span class=\"acc\">la Ley 14.263 y el Anexo del Decreto 1190/12</span>, <span class=\"dim\">que la reglamenta.</span>",
+      "hold": 3.2
+    },
+    {
+      "type": "statement",
+      "html": "¿Quién lee el libro de quejas en tu residencia, y <span class=\"acc\">cada cuánto</span>?",
+      "hold": 3.0
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Cuando una observación queda asentada solo en el libro,</span> <span class=\"acc\">el seguimiento depende de que alguien se acuerde de abrirlo</span>.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "kick": "Gestión de residencias geriátricas, en desarrollo",
+      "html": "Estamos construyendo MUBA GCS <span class=\"acc\">junto a dueños de residencias</span>, <span class=\"dim\">y buscamos las primeras diez.</span>",
+      "hold": 3.4
+    },
+    {
+      "type": "end",
+      "s": "Comentá LIBRO y te escribimos."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-24_patio-y-comedor",
+  "filename": "MUBA_reel_2026-12-24_patio_y_comedor",
+  "angulo": "familias",
+  "theme": "oscuro",
+  "source": "Fuente: Decreto 1190/12 de la Provincia de Buenos Aires, Anexo Único, artículo 10, categoría A, reglamentario de la Ley 14.263, consultado el 24/12/2026.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "En la provincia de Buenos Aires, la reglamentación pide que el patio de una residencia tenga como mínimo",
+      "num": "30 m²",
+      "cap": "y que cuente con <b>espacio verde</b>.",
+      "hold": 3.8
+    },
+    {
+      "type": "data",
+      "kick": "Para la sala de esparcimiento, la norma pide una superficie a razón de",
+      "num": "1 m²",
+      "cap": "por <b>cama habilitada</b>, y nunca menor de 15 metros cuadrados.",
+      "hold": 3.8
+    },
+    {
+      "type": "data",
+      "kick": "En el comedor, la norma pide mesas para",
+      "num": "4 a 6",
+      "cap": "<b>comensales</b>, y como mínimo una silla o sillón por cama en el comedor y la sala de estar.",
+      "hold": 4.2
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Figura en <span class=\"acc\">el artículo 10 del Anexo del Decreto 1190/12</span>, <span class=\"dim\">para las residencias de categoría A.</span>",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">En la visita vale la pena recorrer</span> <span class=\"acc\">el patio, el comedor y la sala</span>, <span class=\"dim\">además de la habitación.</span>",
+      "hold": 3.6
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a quien esté por visitar una residencia."
+    }
+  ]
+}
