@@ -26,6 +26,8 @@ body{{font-family:'MubaD',sans-serif;color:{WHITE};-webkit-font-smoothing:antial
 .num span{{font-size:0.46em;font-weight:450;letter-spacing:-0.01em;padding:0 0.22em}}
 .cap{{font-size:56px;font-weight:450;line-height:1.3;letter-spacing:-0.015em;margin-top:34px}}
 .cap b{{font-weight:650}} .cap.hide{{opacity:0}}
+.lead{{font-size:88px;font-weight:650;line-height:1.08;letter-spacing:-0.03em;margin-top:22px}}
+.lead+.cap{{font-size:46px;margin-top:30px}}
 .big{{font-size:78px;font-weight:600;line-height:1.18;letter-spacing:-0.025em}}
 .dim{{color:{MUTED}}} .acc{{color:{ACC}}}
 .kick{{font-size:40px;font-weight:500;color:{MUTED};letter-spacing:-0.01em;margin-bottom:30px}}
@@ -65,10 +67,10 @@ def build(G):
         foot=f'<div class="src">{src}</div>' if (src and s.get("src",t in("data","list"))) else ""
         hold=float(s.get("hold",3.0)); first=(i==0)
         if t=="data":
-            def d(show): return page(f'{TOP}<div class="mid">{kick}<div class="num" style="font-size:{s.get("fs") or numfs(s["num"])}px">{s["num"]}</div><div class="cap{"" if show else " hide"}">{s["cap"]}</div></div>{foot}')
+            def d(show): return page(f'{TOP}<div class="mid">{kick}<div class="num" style="font-size:{s.get("fs") or numfs(s["num"])}px">{s["num"]}</div>{('<div class="lead">'+s["lead"]+'</div>') if s.get("lead") else ""}<div class="cap{"" if show else " hide"}">{s["cap"]}</div></div>{foot}')
             out.append((f"s{i:02d}a",d(False),0.7 if first else 0.8,None if first else 0.40)); out.append((f"s{i:02d}b",d(True),hold,0.25))
         elif t=="statement":
-            out.append((f"s{i:02d}",page(f'{TOP}<div class="mid">{kick}<div class="big">{s["html"]}</div></div>{foot}'),hold,None if first else 0.40))
+            out.append((f"s{i:02d}",page(f'{TOP}<div class="mid">{kick}<div class="big"{(' style="font-size:%spx;line-height:1.0"'%s["fs"]) if s.get("fs") else ""}>{s["html"]}</div></div>{foot}'),hold,None if first else 0.40))
         elif t=="list":
             n=len(s["items"])
             for j in range(1,n+1):
@@ -87,6 +89,10 @@ def check(G):
     if not G.get("source"): errs.append("falta source (fuente con fecha)")
     if not G.get("slug") or not G.get("filename"): errs.append("faltan slug o filename")
     if S and S[0]["type"] not in("data","statement"): errs.append("la primera pantalla tiene que ser data o statement")
+    if S and S[0]["type"]=="data":
+        ld=re.sub(r"<[^>]+>","",S[0].get("lead","")).split()
+        if not 2<=len(ld)<=6: errs.append("la portada (primera pantalla data) necesita \"lead\" de 2 a 6 palabras, que junto al número diga de qué se trata sin leer nada más (por ejemplo num \"$66.000\" y lead \"pierde una cama vacía por día\")")
+    if S and S[0]["type"]=="statement" and len(re.sub(r"<[^>]+>","",S[0]["html"]).split())>12: errs.append("la portada de tipo statement no puede pasar de 12 palabras")
     tot=0
     for nm,_,h,tr in build(G): tot+=h-(tr or 0)
     if not 18<=tot<=45: errs.append(f"duración {tot:.1f}s fuera de 18 a 45 s")
