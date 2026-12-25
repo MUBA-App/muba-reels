@@ -1,0 +1,50 @@
+{
+  "slug": "2026-12-25_banos-en-la-provincia",
+  "filename": "MUBA_reel_2026-12-25_banos_en_la_provincia",
+  "angulo": "familias",
+  "theme": "claro",
+  "source": "Fuente: Decreto 1190/12 de la Provincia de Buenos Aires, Anexo Único, artículos 10 (categoría A, punto 2.b) y 19, reglamentario de la Ley 14.263, consultado el 25/12/2026.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si estás por visitar una residencia en la provincia de Buenos Aires, la reglamentación para habilitar pide en todo local con sanitarios una abertura de",
+      "num": "80 cm",
+      "lead": "de ancho como mínimo",
+      "cap": "y <b>que abra hacia afuera</b>.",
+      "hold": 3.8
+    },
+    {
+      "type": "list",
+      "kick": "Para los sanitarios, la misma norma pide",
+      "items": [
+        "Agarraderas en todos los sanitarios",
+        "Una ducha por cada inodoro",
+        "Piso antideslizante y pasamano fijo en la ducha",
+        "Agua fría y caliente con canilla mezcladora"
+      ],
+      "hold": 3.4
+    },
+    {
+      "type": "data",
+      "kick": "Para quienes no tienen baño de uso exclusivo en su habitación, la escala empieza con",
+      "num": "1 inodoro",
+      "cap": "hasta <b>5 personas</b>, y sigue con 2 inodoros de <b>6 a 10 personas</b>.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Lo establece <span class=\"acc\">el Anexo del Decreto 1190/12</span>, <span class=\"dim\">entre los requisitos para habilitar una residencia de categoría A.</span>",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Según el artículo 19,</span> <span class=\"acc\">las residencias que ya existían conservan su condición</span> <span class=\"dim\">aunque su planta no cumpla con las medidas nuevas.</span>",
+      "hold": 4.0
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a quien esté por visitar una residencia."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "2026-12-25_basico-asistente-geriatrica",
+  "filename": "MUBA_reel_2026-12-25_basico_asistente_geriatrica",
+  "angulo": "dueños",
+  "theme": "claro",
+  "source": "Fuente: CCT 122/75 de Sanidad, acuerdo salarial del 15/10/2026 publicado por FATSA, básicos mensuales. Las diferencias entre diciembre y enero son un cálculo de MUBA sobre esa escala.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si en tu residencia rige el convenio de Sanidad, en diciembre de 2026 una asistente geriátrica tiene un",
+      "num": "$1.194.642,63",
+      "lead": "de sueldo básico mensual",
+      "cap": "según la escala del <b>CCT 122/75</b>.",
+      "hold": 3.8
+    },
+    {
+      "type": "data",
+      "kick": "A ese básico se le agrega en diciembre una suma no remunerativa mensual de",
+      "num": "$70.000",
+      "cap": "que <b>desde enero de 2027</b> pasa a ser de $60.000.",
+      "hold": 3.4
+    },
+    {
+      "type": "data",
+      "kick": "En enero de 2027 el básico de la misma categoría pasa a ser de",
+      "num": "$1.228.301,68",
+      "cap": "y, con la suma de $60.000, el total sube <b>$23.659,05</b> según un cálculo de MUBA.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "La escala surge del <span class=\"acc\">acuerdo del 15 de octubre de 2026</span>, <span class=\"dim\">que firmaron FATSA y las cámaras del sector, entre ellas la de establecimientos geriátricos.</span>",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "¿Ya tenés cargada la escala de enero en <span class=\"acc\">la liquidación de tu residencia</span>?",
+      "hold": 3.0
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Cuando cada tramo del acuerdo se pasa a mano a la planilla de sueldos,</span> <span class=\"acc\">el costo del mes siguiente se conoce recién al liquidar</span>.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "kick": "Gestión de residencias geriátricas, en desarrollo",
+      "html": "Estamos construyendo MUBA GCS <span class=\"acc\">junto a dueños de residencias</span>, <span class=\"dim\">y buscamos las primeras diez.</span>",
+      "hold": 3.4
+    },
+    {
+      "type": "end",
+      "s": "Comentá ESCALA y te escribimos."
+    }
+  ]
+}

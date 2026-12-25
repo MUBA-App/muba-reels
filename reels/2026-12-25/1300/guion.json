@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-25_pobreza-65-y-mas",
+  "filename": "MUBA_reel_2026-12-25_pobreza_65_y_mas",
+  "angulo": "sector",
+  "theme": "oscuro",
+  "source": "Fuente: INDEC, Incidencia de la pobreza y la indigencia en 31 aglomerados urbanos, primer semestre de 2026, cuadro 3.2 (datos provisorios), informe del 24/9/2026.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Para compartir con colegas del sector, en los 31 aglomerados urbanos que releva el INDEC, el",
+      "num": "14,8%",
+      "lead": "de quienes tienen 65 o más",
+      "cap": "estaba <b>bajo la línea de pobreza</b> en el primer semestre de 2026.",
+      "hold": 3.8
+    },
+    {
+      "type": "data",
+      "kick": "En el total de la población de esos aglomerados, la proporción fue de",
+      "num": "32,3%",
+      "cap": "es decir, <b>más del doble</b>.",
+      "hold": 3.2
+    },
+    {
+      "type": "data",
+      "kick": "Entre los chicos de 0 a 14 años, la proporción fue de",
+      "num": "44,5%",
+      "cap": "que es <b>la más alta</b> de los cuatro grupos de edad.",
+      "hold": 3.2
+    },
+    {
+      "type": "statement",
+      "html": "Las personas de 65 años y más son <span class=\"acc\">el grupo de edad con la menor proporción</span> <span class=\"dim\">bajo la línea de pobreza, y el 2,2% estaba bajo la línea de indigencia.</span>",
+      "hold": 4.0
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Son datos provisorios del INDEC, <span class=\"dim\">tomados de la</span> <span class=\"acc\">Encuesta Permanente de Hogares</span> <span class=\"dim\">en 31 aglomerados urbanos.</span>",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "html": "¿Cómo se reparte el pago de la cuota entre la persona mayor y su familia <span class=\"acc\">en tu residencia</span>?",
+      "hold": 3.2
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a un colega del sector."
+    }
+  ]
+}
