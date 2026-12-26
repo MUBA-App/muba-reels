@@ -1,0 +1,55 @@
+{
+  "slug": "2026-12-26_concurrencia-diaria-del-medico",
+  "filename": "MUBA_reel_2026-12-26_concurrencia_diaria_del_medico",
+  "angulo": "dueños",
+  "theme": "oscuro",
+  "source": "Fuente: Decreto 1190/12 de la Provincia de Buenos Aires, Anexo Único, artículo 9, categoría A, y Ley 14.263, artículo 7, consultados el 26/12/2026. Los 365 días y los 104 de fin de semana son un cálculo de MUBA sobre el calendario de 2027.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si dirigís una residencia en la provincia de Buenos Aires, en 2027 son",
+      "num": "365 días",
+      "lead": "de concurrencia del médico",
+      "cap": "porque la reglamentación pide que sea <b>diaria</b>.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "El artículo 9 del Anexo dice que en las residencias de categoría A <span class=\"acc\">será diaria la concurrencia del médico</span> <span class=\"dim\">a cargo de la atención de los residentes.</span>",
+      "hold": 4.0
+    },
+    {
+      "type": "data",
+      "kick": "De los 365 días de 2027, caen en sábado o en domingo",
+      "num": "104",
+      "cap": "que son <b>52 sábados y 52 domingos</b>, según un cálculo de MUBA sobre el calendario.",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "html": "La Ley 14.263 agrega que el personal tiene que estar <span class=\"acc\">en forma continua y permanente</span>, <span class=\"dim\">en número acorde con la cantidad de residentes.</span>",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "¿Dónde queda asentado en tu residencia <span class=\"acc\">qué días concurrió el médico</span>?",
+      "hold": 3.0
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Cuando esa constancia depende de una firma en un cuaderno o de un mensaje en el grupo,</span> <span class=\"acc\">reconstruir un mes lleva tiempo</span>.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "kick": "Gestión de residencias geriátricas, en desarrollo",
+      "html": "Estamos construyendo MUBA GCS <span class=\"acc\">junto a dueños de residencias</span>, <span class=\"dim\">y buscamos las primeras diez.</span>",
+      "hold": 3.4
+    },
+    {
+      "type": "end",
+      "s": "Comentá GUARDIAS y te escribimos."
+    }
+  ]
+}

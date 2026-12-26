@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-26_termometros-y-tensiometros-en-la-provincia",
+  "filename": "MUBA_reel_2026-12-26_termometros_y_tensiometros_en_la_provincia",
+  "angulo": "familias",
+  "theme": "oscuro",
+  "source": "Fuente: Decreto 1190/12 de la Provincia de Buenos Aires, Anexo Único, artículo 10, categoría A, punto 1, reglamentario de la Ley 14.263, consultado el 26/12/2026. El ejemplo de 36 residentes es un cálculo de MUBA.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si estás eligiendo una residencia en la provincia de Buenos Aires, la reglamentación para habilitar pide",
+      "num": "1 cada 12",
+      "lead": "un termómetro cada doce residentes",
+      "cap": "y <b>no menos de dos</b> en total.",
+      "hold": 3.8
+    },
+    {
+      "type": "list",
+      "kick": "La misma norma pide, con no menos de dos de cada uno,",
+      "items": [
+        "Un estetoscopio cada 12 residentes",
+        "Un nebulizador cada 12 residentes",
+        "Un tensiómetro cada 20 residentes"
+      ],
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "html": "También pide <span class=\"acc\">un botiquín de urgencia bajo llave</span>, <span class=\"dim\">ubicado en el consultorio médico o en el office de enfermería.</span>",
+      "hold": 3.6
+    },
+    {
+      "type": "data",
+      "kick": "En una residencia con 36 residentes, la cuenta da como mínimo",
+      "num": "3",
+      "cap": "termómetros, 3 estetoscopios, 3 nebulizadores y <b>2 tensiómetros</b>, según un cálculo de MUBA.",
+      "hold": 4.0
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Lo establece <span class=\"acc\">el Anexo del Decreto 1190/12</span>, <span class=\"dim\">entre los requisitos de equipamiento para habilitar una residencia de categoría A.</span>",
+      "hold": 3.6
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a quien esté eligiendo una residencia."
+    }
+  ]
+}

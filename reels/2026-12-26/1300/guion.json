@@ -1,0 +1,56 @@
+{
+  "slug": "2026-12-26_hogares-unipersonales-en-la-ciudad",
+  "filename": "MUBA_reel_2026-12-26_hogares_unipersonales_en_la_ciudad",
+  "angulo": "sector",
+  "theme": "claro",
+  "source": "Fuente: Instituto de Estadística y Censos de la Ciudad Autónoma de Buenos Aires, La Ciudad de Buenos Aires entre dos Censos 2010-2022, Características demográficas, cuadros C.7 (tamaño medio) y C.8 (hogares unipersonales) y texto de la sección de hogares, informe del 12/3/2026.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Para compartir con colegas porteños, en la Ciudad de Buenos Aires el",
+      "num": "39,3%",
+      "lead": "de los hogares es unipersonal",
+      "cap": "según el <b>Censo 2022</b>.",
+      "hold": 3.8
+    },
+    {
+      "type": "data",
+      "kick": "En el Censo 2010, la proporción de hogares unipersonales de la Ciudad era de",
+      "num": "30,3%",
+      "cap": "es decir, <b>9 puntos menos</b>.",
+      "hold": 3.2
+    },
+    {
+      "type": "data",
+      "kick": "El tamaño medio de los hogares porteños bajó entre los dos censos a",
+      "num": "2,2",
+      "cap": "personas por hogar, <b>desde 2,5 en 2010</b>.",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "html": "Según el mismo informe, <span class=\"acc\">un tercio de los hogares unipersonales</span> <span class=\"dim\">de 2022 corresponde a personas adultas mayores, con predominio de mujeres.</span>",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "En 1980 el promedio era de <span class=\"acc\">3,1 personas por hogar</span>, <span class=\"dim\">y desde el censo de 1991 se ubica por debajo de 3.</span>",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Los datos son del Instituto de Estadística y Censos de la Ciudad Autónoma de Buenos Aires, <span class=\"dim\">en un informe publicado el</span> <span class=\"acc\">12 de marzo de 2026</span>.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "¿Cuántas de las consultas que recibe tu residencia vienen de <span class=\"acc\">personas que viven solas</span>?",
+      "hold": 3.2
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a un colega del sector."
+    }
+  ]
+}
