@@ -1,0 +1,56 @@
+{
+  "slug": "2026-12-27_poblacion-de-80-y-mas-en-2040",
+  "filename": "MUBA_reel_2026-12-27_poblacion_de_80_y_mas_en_2040",
+  "angulo": "sector",
+  "theme": "oscuro",
+  "source": "Cálculo de MUBA sobre INDEC, Estimaciones y proyecciones de población, por sexo y edad, total del país, años 2022-2040 (octubre de 2025), cuadros 1 y 2.1, población estimada al 1 de julio de cada año, sumando las edades simples de 80 a 99 años y el grupo de 100 y más.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Para compartir con colegas del sector, entre 2026 y 2040 la Argentina tendría",
+      "num": "45,4%",
+      "lead": "más personas de 80 y más",
+      "cap": "según un cálculo de MUBA sobre <b>proyecciones del INDEC</b>.",
+      "hold": 3.8
+    },
+    {
+      "type": "data",
+      "kick": "Para el 1 de julio de 2026, la suma de las edades de 80 años y más da",
+      "num": "1.477.106",
+      "cap": "personas en <b>todo el país</b>.",
+      "hold": 3.2
+    },
+    {
+      "type": "data",
+      "kick": "Para el 1 de julio de 2040, la misma suma da",
+      "num": "2.147.326",
+      "cap": "personas, es decir, <b>670.220 más</b>.",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "html": "En esos mismos años la población total pasaría de 46.466.688 a 47.514.116 personas, <span class=\"acc\">un 2,3% más</span>.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "De ese modo, las personas de 80 años y más pasarían <span class=\"acc\">del 3,2% al 4,5%</span> <span class=\"dim\">de la población del país.</span>",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Los datos de base son de las proyecciones de población 2022-2040 del INDEC, <span class=\"dim\">publicadas en</span> <span class=\"acc\">octubre de 2025</span>.",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "html": "¿Cuántas de las personas que viven hoy en tu residencia <span class=\"acc\">tienen 80 años o más</span>?",
+      "hold": 3.0
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a un colega del sector."
+    }
+  ]
+}

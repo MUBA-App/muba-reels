@@ -1,0 +1,62 @@
+{
+  "slug": "2026-12-27_asistentes-por-turno-en-la-ciudad",
+  "filename": "MUBA_reel_2026-12-27_asistentes_por_turno_en_la_ciudad",
+  "angulo": "dueños",
+  "theme": "claro",
+  "source": "Fuente: Decreto 170/18 de la Ciudad de Buenos Aires, Anexo I, artículo 18, texto según el Decreto 422/19 (Boletín Oficial de la Ciudad del 28/11/2019), categorías A, B y C, consultado el 27/12/2026. El ejemplo de 31 plazas es un cálculo de MUBA.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si dirigís una residencia porteña de categoría A, B o C, para el turno noche la reglamentación pide un asistente gerontológico cada",
+      "num": "35 plazas",
+      "lead": "habilitadas y ocupadas, o fracción",
+      "cap": "en un turno de <b>8 horas</b>.",
+      "hold": 3.8
+    },
+    {
+      "type": "data",
+      "kick": "A la mañana y a la tarde, también en turnos de 8 horas, la proporción es de un asistente cada",
+      "num": "30 plazas",
+      "cap": "habilitadas y ocupadas, <b>o fracción</b>.",
+      "hold": 3.2
+    },
+    {
+      "type": "statement",
+      "html": "La misma proporción rige para <span class=\"acc\">el enfermero o auxiliar de enfermería</span>, <span class=\"dim\">con uno cada 30 plazas de día y uno cada 35 de noche.</span>",
+      "hold": 3.6
+    },
+    {
+      "type": "data",
+      "kick": "Como la norma dice «o fracción», con 31 plazas ocupadas la cuenta de asistentes da por día",
+      "num": "5 turnos",
+      "cap": "que son 2 a la mañana, 2 a la tarde y <b>1 a la noche</b>, según un cálculo de MUBA.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Lo fija <span class=\"acc\">el artículo 18 del Anexo I del Decreto 170/18</span>, <span class=\"dim\">en el texto del Decreto 422/19, para las categorías A, B y C.</span>",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "html": "¿De dónde sacás <span class=\"acc\">cuántas plazas hay ocupadas</span> cuando armás los turnos de la semana?",
+      "hold": 3.0
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Cuando la ocupación está en un cuaderno y los turnos en una planilla,</span> <span class=\"acc\">cruzar los dos datos lleva tiempo cada semana</span>.",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "kick": "Gestión de residencias geriátricas, en desarrollo",
+      "html": "Estamos construyendo MUBA GCS <span class=\"acc\">junto a dueños de residencias</span>, <span class=\"dim\">y buscamos las primeras diez.</span>",
+      "hold": 3.2
+    },
+    {
+      "type": "end",
+      "s": "Comentá TURNOS y te escribimos."
+    }
+  ]
+}

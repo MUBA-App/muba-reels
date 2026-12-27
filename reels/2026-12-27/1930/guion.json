@@ -1,0 +1,55 @@
+{
+  "slug": "2026-12-27_hogar-de-dia-en-la-provincia",
+  "filename": "MUBA_reel_2026-12-27_hogar_de_dia_en_la_provincia",
+  "angulo": "familias",
+  "theme": "claro",
+  "source": "Fuente: Decreto 1190/12 de la Provincia de Buenos Aires, Anexo Único, artículos 9 y 10, categoría B, reglamentario de la Ley 14.263, consultado el 27/12/2026. Las 14 horas son un cálculo de MUBA sobre el horario de 7 a 21.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si buscás un hogar de día en la provincia de Buenos Aires, la reglamentación permite permanecer",
+      "num": "de 7 a 21",
+      "lead": "en un hogar de día",
+      "cap": "desde las siete hasta las veintiún horas, es decir, hasta <b>14 horas</b> por día.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "El hogar de día es la categoría B de la norma, <span class=\"dim\">y está destinado a adultos mayores</span> <span class=\"acc\">con autovalidez o dependencia media</span>.",
+      "hold": 3.6
+    },
+    {
+      "type": "list",
+      "kick": "Según el artículo 9 del Anexo, el hogar de día se ocupa de",
+      "items": [
+        "La alimentación",
+        "El control y mantenimiento de la salud",
+        "La higiene",
+        "La recreación ambulatoria"
+      ],
+      "hold": 4.0
+    },
+    {
+      "type": "data",
+      "kick": "La sala de terapia ocupacional de un hogar de día tiene que medir como mínimo",
+      "num": "20 m²",
+      "cap": "para grupos de hasta <b>15 personas</b>, con 1 metro cuadrado más por cada persona adicional.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "El artículo 10 también pide <span class=\"acc\">un office de enfermería, sanitarios diferenciados por sexo y cocina</span>, <span class=\"dim\">entre otros locales.</span>",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Lo establece <span class=\"acc\">el Anexo del Decreto 1190/12</span>, <span class=\"dim\">que reglamenta la Ley 14.263 de la provincia de Buenos Aires.</span>",
+      "hold": 3.2
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a quien esté buscando un hogar de día."
+    }
+  ]
+}
