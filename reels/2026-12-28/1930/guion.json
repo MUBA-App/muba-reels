@@ -1,0 +1,58 @@
+{
+  "slug": "2026-12-28_despensa-y-cocina-en-la-provincia",
+  "filename": "MUBA_reel_2026-12-28_despensa_y_cocina_en_la_provincia",
+  "angulo": "familias",
+  "theme": "oscuro",
+  "source": "Fuente: Decreto 1190/12 de la Provincia de Buenos Aires, Anexo Único, artículo 10, categoría A, punto 2.e, reglamentario de la Ley 14.263, consultado el 28/12/2026.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si buscás una residencia en la provincia de Buenos Aires, para habilitarse la reglamentación le pide una despensa con víveres secos y enlatados para un mínimo de",
+      "num": "3 días",
+      "cap": "que no se puede ocupar con <b>elementos de limpieza ni medicamentos</b>.",
+      "hold": 3.8,
+      "lead": "de víveres en la despensa"
+    },
+    {
+      "type": "data",
+      "kick": "Para la vajilla, la misma norma pide",
+      "num": "1 juego",
+      "lead": "completo por cama",
+      "cap": "con platos hondos, playos y de postre, taza, compotera, vaso y <b>cubiertos de acero inoxidable</b>.",
+      "hold": 3.8
+    },
+    {
+      "type": "data",
+      "kick": "La cocina tiene que tener, como mínimo, 4 hornallas, horno y parrilla hasta 20 camas, y con más de 20 camas el mínimo pasa a",
+      "num": "6 hornallas",
+      "cap": "también con <b>horno y parrilla</b>.",
+      "hold": 3.4
+    },
+    {
+      "type": "list",
+      "kick": "Entre el equipamiento mínimo de la cocina también figuran",
+      "items": [
+        "La heladera",
+        "La licuadora",
+        "La balanza",
+        "La campana con extracción forzada"
+      ],
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "La norma también pide que los alimentos lleguen <span class=\"acc\">en óptimas condiciones de temperatura</span> <span class=\"dim\">al comedor, o al dormitorio cuando se trata de residentes dependientes.</span>",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Lo establece <span class=\"acc\">el artículo 10 del Anexo del Decreto 1190/12</span>, <span class=\"dim\">para las residencias de categoría A de la provincia de Buenos Aires.</span>",
+      "hold": 3.2
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a quien esté buscando una residencia."
+    }
+  ]
+}

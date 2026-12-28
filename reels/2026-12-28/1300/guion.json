@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-28_causas-de-defuncion-en-60-y-mas",
+  "filename": "MUBA_reel_2026-12-28_causas_de_defuncion_en_60_y_mas",
+  "angulo": "sector",
+  "theme": "claro",
+  "source": "Fuente: INDEC, Dosier estadístico de personas mayores 2026 (octubre de 2026), gráficos 3.2 y 3.3, total del país, a partir de datos de la DEIS del Ministerio de Salud de la Nación.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si trabajás con personas mayores, este dato es para compartir. En 2024 las enfermedades del sistema circulatorio explicaron el",
+      "num": "32,8%",
+      "lead": "de las defunciones desde los 60",
+      "cap": "años de edad en todo el país, frente a <b>26,9%</b> en 2017.",
+      "hold": 4.0
+    },
+    {
+      "type": "data",
+      "kick": "En ese mismo año, las enfermedades respiratorias explicaron el",
+      "num": "24,9%",
+      "cap": "y los tumores, el <b>16,8%</b>.",
+      "hold": 3.6
+    },
+    {
+      "type": "data",
+      "kick": "Entre las personas de 75 años y más, las enfermedades respiratorias llegaron al",
+      "num": "28,0%",
+      "cap": "frente a <b>18,8%</b> entre los 60 y los 74 años.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "Con los tumores la relación se invierte, porque explicaron <span class=\"acc\">el 25,6% entre los 60 y los 74 años</span> <span class=\"dim\">y el 12,2% a partir de los 75.</span>",
+      "hold": 4.2
+    },
+    {
+      "type": "statement",
+      "html": "Según el INDEC, entre 2017 y 2024 el peso de las enfermedades circulatorias aumentó <span class=\"acc\">6&nbsp;puntos porcentuales</span>.",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Los datos son del Dosier de personas mayores del INDEC, <span class=\"acc\">de octubre de 2026</span>, <span class=\"dim\">con datos de la DEIS del Ministerio de Salud de la Nación.</span>",
+      "hold": 3.8
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a un colega del sector."
+    }
+  ]
+}

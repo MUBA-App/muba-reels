@@ -1,0 +1,62 @@
+{
+  "slug": "2026-12-28_licencia-paga-por-enfermedad",
+  "filename": "MUBA_reel_2026-12-28_licencia_paga_por_enfermedad",
+  "angulo": "dueños",
+  "theme": "oscuro",
+  "source": "Fuente: Ley 20.744 de Contrato de Trabajo, artículo 208, texto actualizado de Infoleg consultado el 28/12/2026. La Ley 27.802 (Boletín Oficial del 6/3/2026) no modificó ese artículo.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si dirigís una residencia, cuando un empleado no puede trabajar por una enfermedad o un accidente inculpable, la ley le conserva el sueldo por un plazo de hasta",
+      "num": "3 a 12",
+      "lead": "meses por cada enfermedad",
+      "cap": "según su <b>antigüedad</b> y según tenga o no carga de familia.",
+      "hold": 3.8
+    },
+    {
+      "type": "data",
+      "kick": "Con menos de 5 años de antigüedad, el plazo máximo es de",
+      "num": "3 meses",
+      "cap": "y se extiende a <b>6 meses</b> si tiene carga de familia.",
+      "hold": 3.2
+    },
+    {
+      "type": "data",
+      "kick": "Con más de 5 años de antigüedad, el plazo máximo es de",
+      "num": "6 meses",
+      "cap": "y se extiende a <b>12 meses</b> si tiene carga de familia.",
+      "hold": 3.2
+    },
+    {
+      "type": "statement",
+      "html": "Durante ese tiempo la residencia paga ese sueldo <span class=\"acc\">y además tiene que cubrir el puesto</span>, <span class=\"dim\">porque el turno se trabaja igual.</span>",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Lo fija <span class=\"acc\">el artículo 208 de la Ley 20.744</span>, <span class=\"dim\">que la Ley 27.802 de 2026 no modificó.</span>",
+      "hold": 3.0
+    },
+    {
+      "type": "statement",
+      "html": "¿Sabés <span class=\"acc\">cuántos días de licencia paga</span> tuvo tu equipo este año y cuánto costó cubrirlos?",
+      "hold": 3.0
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Cuando las licencias están en una planilla y los reemplazos en el grupo de WhatsApp,</span> <span class=\"acc\">armar esa cuenta lleva horas</span>.",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "kick": "Gestión de residencias geriátricas, en desarrollo",
+      "html": "Estamos construyendo MUBA GCS <span class=\"acc\">junto a dueños de residencias</span>, <span class=\"dim\">y buscamos las primeras diez.</span>",
+      "hold": 3.2
+    },
+    {
+      "type": "end",
+      "s": "Comentá LICENCIAS y te escribimos."
+    }
+  ]
+}
