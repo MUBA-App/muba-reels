@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-29_personas-de-80-y-mas-por-cada-100-de-50-a-64-en-la-ciudad",
+  "filename": "MUBA_reel_2026-12-29_personas_de_80_y_mas_por_cada_100_de_50_a_64",
+  "angulo": "sector",
+  "theme": "oscuro",
+  "source": "Fuente: Instituto de Estadística y Censos de la Ciudad Autónoma de Buenos Aires, La Ciudad de Buenos Aires entre dos Censos 2010-2022, Características demográficas, cuadros C.3 y C.6, informe del 12/3/2026.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si trabajás con personas mayores en la Ciudad de Buenos Aires, este dato es para compartir. Por cada 100 porteños de 50 a 64 años, en el Censo 2022 había",
+      "num": "29,9",
+      "lead": "personas de 80 y más",
+      "cap": "frente a <b>30,4</b> en el Censo 2010.",
+      "hold": 4.0
+    },
+    {
+      "type": "statement",
+      "html": "El instituto de estadística de la Ciudad lo llama <span class=\"acc\">índice de dependencia potencial de padres</span>, <span class=\"dim\">porque relaciona a las personas de 80 años y más con las de 50 a 64.</span>",
+      "hold": 4.0
+    },
+    {
+      "type": "data",
+      "kick": "En el mismo informe, por cada 100 personas en edades potencialmente activas la Ciudad tenía",
+      "num": "26,1",
+      "cap": "personas de <b>65 años y más</b>, frente a 24,4 en 2010.",
+      "hold": 3.6
+    },
+    {
+      "type": "data",
+      "kick": "Las personas de 65 años y más eran, en las viviendas particulares, el",
+      "num": "17,3%",
+      "cap": "de la población de la Ciudad, frente a <b>16,0%</b> en 2010.",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "html": "Según el informe, ese índice da cuenta de la relación entre <span class=\"acc\">quienes pueden requerir ayudas y cuidados</span> <span class=\"dim\">y sus potenciales hijas e hijos.</span>",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Los datos son del informe La Ciudad de Buenos Aires entre dos Censos 2010-2022, <span class=\"acc\">del 12 de marzo de 2026</span>.",
+      "hold": 3.4
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a un colega del sector."
+    }
+  ]
+}

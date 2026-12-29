@@ -1,0 +1,55 @@
+{
+  "slug": "2026-12-29_residencias-a1-y-a2-en-la-provincia",
+  "filename": "MUBA_reel_2026-12-29_residencias_a1_y_a2_en_la_provincia",
+  "angulo": "familias",
+  "theme": "claro",
+  "source": "Fuente: Decreto 1190/12 de la Provincia de Buenos Aires, Anexo Único, artículo 9, reglamentario de la Ley 14.263, texto de normas.gba.gob.ar consultado el 29/12/2026.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si buscás una residencia en la provincia de Buenos Aires, la reglamentación distingue, según el nivel de dependencia de quienes pueden vivir ahí, las residencias",
+      "num": "A1 y A2",
+      "lead": "dos tipos de residencia",
+      "cap": "que son las de <b>baja complejidad</b> y las de <b>alta complejidad</b>.",
+      "hold": 3.8
+    },
+    {
+      "type": "list",
+      "kick": "La misma norma define tres niveles para las personas mayores",
+      "items": [
+        "Autovalidez",
+        "Dependencia media",
+        "Dependencia total"
+      ],
+      "hold": 2.4
+    },
+    {
+      "type": "statement",
+      "html": "La dependencia media es la de quien <span class=\"acc\">requiere algún tipo de supervisión</span> <span class=\"dim\">para alimentarse, higienizarse o para el resto de las actividades diarias.</span>",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "html": "La dependencia total es la de quien <span class=\"acc\">necesita ayuda permanente</span> <span class=\"dim\">para realizar las actividades de la vida diaria.</span>",
+      "hold": 3.2
+    },
+    {
+      "type": "data",
+      "kick": "Las residencias A1 están destinadas a personas con autovalidez o dependencia media, y las A2 pueden tener residentes de los",
+      "num": "3 niveles",
+      "cap": "incluida la <b>dependencia total</b>.",
+      "hold": 3.6
+    },
+    {
+      "type": "data",
+      "kick": "La norma también contempla el hogar sustituto, que es una casa de familia que puede alojar hasta",
+      "num": "4 personas",
+      "cap": "mayores, en forma <b>permanente o transitoria</b>.",
+      "hold": 3.4
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a quien esté buscando una residencia."
+    }
+  ]
+}

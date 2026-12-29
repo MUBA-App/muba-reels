@@ -1,0 +1,53 @@
+{
+  "slug": "2026-12-29_inspecciones-municipales-en-la-provincia",
+  "filename": "MUBA_reel_2026-12-29_inspecciones_municipales_en_la_provincia",
+  "angulo": "dueños",
+  "theme": "claro",
+  "source": "Fuente: Ley 14.263 de la Provincia de Buenos Aires, artículos 8, 13 y 17, y Decreto 1190/12, Anexo Único, artículos 9 y 13, textos de normas.gba.gob.ar consultados el 29/12/2026.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si dirigís una residencia bonaerense, este dato es sobre quién la inspecciona. Para inspeccionar, la reglamentación dice que los municipios tienen que designar, como mínimo,",
+      "num": "2 agentes",
+      "lead": "con un curso aprobado",
+      "cap": "que es el de auxiliares de inspección para <b>referentes municipales</b>.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "Las inspecciones las realiza <span class=\"acc\">la Dirección de Fiscalización Sanitaria</span>, <span class=\"dim\">y cada municipio puede inspeccionar por su cuenta o junto con esa Dirección.</span>",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "html": "Los inspectores municipales labran <span class=\"acc\">un Acta de Inspección en todos los casos</span>, <span class=\"dim\">y esas actas se remiten a la Dirección de Fiscalización Sanitaria.</span>",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "La Ley 14.263 dice que los establecimientos <span class=\"acc\">son inspeccionados periódicamente</span>, <span class=\"dim\">para verificar que se cumplan la ley y su reglamentación.</span>",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "html": "¿Cuánto tiempo te lleva hoy reunir <span class=\"acc\">el libro de ingresos y egresos, el libro de quejas y las historias clínicas</span>?",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Cuando cada registro está en un cuaderno o en una planilla distinta,</span> <span class=\"acc\">reunirlos lleva más tiempo</span>.",
+      "hold": 3.2
+    },
+    {
+      "type": "statement",
+      "kick": "Gestión de residencias geriátricas, en desarrollo",
+      "html": "Estamos construyendo MUBA GCS <span class=\"acc\">junto a dueños de residencias</span>, <span class=\"dim\">y buscamos las primeras diez.</span>",
+      "hold": 3.2
+    },
+    {
+      "type": "end",
+      "s": "Comentá INSPECCIONES y te escribimos."
+    }
+  ]
+}
