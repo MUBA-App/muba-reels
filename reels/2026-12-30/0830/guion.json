@@ -1,0 +1,55 @@
+{
+  "slug": "2026-12-30_preaviso-de-quien-renuncia",
+  "filename": "MUBA_reel_2026-12-30_preaviso_de_quien_renuncia",
+  "angulo": "dueños",
+  "theme": "oscuro",
+  "source": "Fuente: Ley 20.744 de Contrato de Trabajo, artículo 231, con el inciso b) sustituido por la Ley 27.802 (Boletín Oficial del 6/3/2026), consultado el 30/12/2026.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si dirigís una residencia y alguien de tu equipo renuncia, la ley de contrato de trabajo le pide un preaviso de",
+      "num": "15 días",
+      "lead": "de preaviso al renunciar",
+      "cap": "que es el plazo del <b>trabajador</b> cuando las partes no fijan uno mayor.",
+      "hold": 3.8
+    },
+    {
+      "type": "data",
+      "kick": "Cuando el contrato lo disuelve el empleador, el preaviso es de",
+      "num": "1 mes",
+      "cap": "con hasta <b>5 años</b> de antigüedad, y de <b>2 meses</b> cuando la antigüedad es mayor.",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Durante el período de prueba <span class=\"acc\">no se requiere preaviso</span>, <span class=\"dim\">según el texto del artículo 231 que rige desde marzo de 2026.</span>",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "html": "En esos 15 días hay que <span class=\"acc\">encontrar el reemplazo, cubrir los turnos y traspasar el trabajo diario</span>.",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "html": "¿Cuántas renuncias tuviste este año, y <span class=\"acc\">cuánto de lo que sabía cada persona quedó por escrito</span>?",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Cuando las rutinas y las novedades de cada turno están en la memoria de quien se va,</span> <span class=\"acc\">el reemplazo arranca con menos información</span>.",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "kick": "Gestión de residencias geriátricas, en desarrollo",
+      "html": "Estamos construyendo MUBA GCS <span class=\"acc\">junto a dueños de residencias</span>, <span class=\"dim\">y buscamos las primeras diez.</span>",
+      "hold": 3.2
+    },
+    {
+      "type": "end",
+      "s": "Comentá EQUIPO y te escribimos."
+    }
+  ]
+}

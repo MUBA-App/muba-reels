@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-30_indice-de-envejecimiento-del-pais",
+  "filename": "MUBA_reel_2026-12-30_indice_de_envejecimiento_del_pais",
+  "angulo": "sector",
+  "theme": "claro",
+  "source": "Fuente: INDEC, Censo 2022, resultados definitivos, Indicadores demográficos por sexo y edad, cuadro 8, noviembre de 2023. Cálculo de MUBA sobre esos datos para la diferencia de 13 puntos y para la relación por cada dos chicos.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si trabajás con personas mayores, este dato del Censo 2022 es para compartir. Por cada 100 chicos de 0 a 14 años, en la Argentina había",
+      "num": "53",
+      "lead": "personas de 65 y más",
+      "cap": "frente a <b>40</b> en el Censo 2010.",
+      "hold": 4.0
+    },
+    {
+      "type": "statement",
+      "html": "El INDEC lo llama <span class=\"acc\">índice de envejecimiento</span>, <span class=\"dim\">porque compara la cantidad de personas de 65 años y más con la de chicos de 0 a 14.</span>",
+      "hold": 3.8
+    },
+    {
+      "type": "data",
+      "kick": "Entre el Censo 2010 y el Censo 2022, el índice del país subió",
+      "num": "13 puntos",
+      "cap": "al pasar de <b>40 a 53</b>.",
+      "hold": 3.4
+    },
+    {
+      "type": "data",
+      "kick": "En la provincia de Buenos Aires el índice de 2022 era de",
+      "num": "55",
+      "cap": "y en Santa Fe llegaba a <b>60</b>.",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Dicho de otro modo,</span> en 2022 había en el país <span class=\"acc\">más de una persona de 65 años y más por cada dos chicos</span>.",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Los datos son de los resultados definitivos del Censo 2022, <span class=\"acc\">que el INDEC publicó en noviembre de 2023</span>.",
+      "hold": 3.2
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a un colega del sector."
+    }
+  ]
+}

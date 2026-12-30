@@ -1,0 +1,49 @@
+{
+  "slug": "2026-12-30_sistemas-de-seguridad-en-la-provincia",
+  "filename": "MUBA_reel_2026-12-30_sistemas_de_seguridad_en_la_provincia",
+  "angulo": "familias",
+  "theme": "oscuro",
+  "source": "Fuente: Decreto 1190/12 de la Provincia de Buenos Aires, Anexo Único, artículo 10, categoría A, punto 3 (normas de seguridad), reglamentario de la Ley 14.263, texto de normas.gba.gob.ar consultado el 30/12/2026. Conteo de MUBA sobre el punto 3.a.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si buscás una residencia en la provincia de Buenos Aires, la reglamentación dice que, para habilitarse, una residencia tiene que contar con",
+      "num": "5 sistemas",
+      "lead": "en sus normas de seguridad",
+      "cap": "entre ellos, la <b>calefacción</b> y la <b>seguridad contra incendio</b>.",
+      "hold": 3.8
+    },
+    {
+      "type": "list",
+      "kick": "Los cinco sistemas que enumera la norma",
+      "items": [
+        "Calefacción segura y adecuada",
+        "Seguridad contra incendio",
+        "Seguridad contra pérdida de gas",
+        "Seguridad contra descarga eléctrica",
+        "Llamado independiente por cama"
+      ],
+      "hold": 2.4
+    },
+    {
+      "type": "statement",
+      "html": "En la calefacción quedan excluidos <span class=\"acc\">los sistemas de combustión a hogar abierto</span> <span class=\"dim\">en los dormitorios y en los lugares de circulación general.</span>",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Si el edificio tiene más de una planta y no cuenta con medios mecánicos de elevación,</span> <span class=\"acc\">quien necesita silla de ruedas, muletas u otra ayuda para moverse no puede ser alojado en los pisos altos</span>.",
+      "hold": 4.4
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Los patios, los pasos, los accesos, las escaleras y las rampas <span class=\"acc\">tienen que mantenerse libres</span> <span class=\"dim\">de todo lo que impida la circulación.</span>",
+      "hold": 3.6
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a quien esté buscando una residencia."
+    }
+  ]
+}
