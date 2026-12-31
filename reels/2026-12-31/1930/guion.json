@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-31_horas-de-actividades-en-la-ciudad",
+  "filename": "MUBA_reel_2026-12-31_horas_de_actividades_en_la_ciudad",
+  "angulo": "familias",
+  "theme": "claro",
+  "source": "Fuente: Decreto 170/18 de la Ciudad de Buenos Aires, Anexo I, artículo 18, texto según Decreto 422/19 (Boletín Oficial de la Ciudad del 28/11/2019), reglamentario de la Ley 5670, texto de cedom.gob.ar consultado el 31/12/2026.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si buscás una residencia en la Ciudad de Buenos Aires, la reglamentación pide un profesional de terapia ocupacional, musicoterapia o recreación con un mínimo de",
+      "num": "5 horas",
+      "lead": "semanales cada 30 plazas",
+      "cap": "habilitadas y ocupadas, <b>o fracción</b>.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "El profesional puede ser <span class=\"acc\">licenciado en Terapia Ocupacional, musicoterapeuta</span> <span class=\"dim\">o tener capacitación afín a oficios y recreación.</span>",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "La medida se cuenta sobre <span class=\"acc\">las plazas habilitadas y ocupadas</span>, <span class=\"dim\">de modo que una fracción de 30 también suma.</span>",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "El requisito figura para <span class=\"acc\">las residencias y los hogares de día de las categorías A, B y C</span> <span class=\"dim\">de la ley porteña, con el texto publicado en noviembre de 2019.</span>",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "Cuando visites una residencia, podés preguntar <span class=\"acc\">qué actividades hay en la semana y quién las coordina</span>.",
+      "hold": 3.8
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a quien esté buscando una residencia."
+    }
+  ]
+}

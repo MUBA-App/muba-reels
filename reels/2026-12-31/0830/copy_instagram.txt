@@ -1,0 +1,9 @@
+4 datos de cada persona consigna el Libro de Residentes o Concurrentes de una residencia porteña, y 5 anotaciones lleva, como mínimo, el Libro de Inspecciones.
+
+En el primero van los datos personales, la cobertura si corresponde, el grado de dependencia y el contacto de los responsables primarios, y se actualiza en cada alta, baja o modificación, con el motivo. En el segundo van la ubicación, la clasificación, el titular, el expediente de habilitación y el número de registro.
+
+Estamos construyendo MUBA GCS junto a dueños de residencias, y buscamos las primeras diez. Comentá LIBROS y te escribimos.
+
+Fuente: Decreto 170/18 de la Ciudad, Anexo I, artículos 28 y 29 (Boletín Oficial de la Ciudad del 31/5/2018), consultado el 31/12/2026. Conteo de MUBA sobre esos artículos.
+
+#geriatricos #residenciasgeriatricas #adultosmayores #ley5670 #gestiondesalud

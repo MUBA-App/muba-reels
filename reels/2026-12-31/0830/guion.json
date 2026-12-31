@@ -1,0 +1,66 @@
+{
+  "slug": "2026-12-31_anotaciones-de-los-libros-en-la-ciudad",
+  "filename": "MUBA_reel_2026-12-31_anotaciones_de_los_libros_en_la_ciudad",
+  "angulo": "dueños",
+  "theme": "claro",
+  "source": "Fuente: Decreto 170/18 de la Ciudad de Buenos Aires, Anexo I, artículos 28 y 29, reglamentario de la Ley 5670 (Boletín Oficial de la Ciudad del 31/5/2018), texto de cedom.gob.ar consultado el 31/12/2026. Conteo de MUBA sobre esos artículos.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si dirigís una residencia en la Ciudad, la reglamentación dice que el Libro de Residentes consigna, de cada persona,",
+      "num": "4 datos",
+      "lead": "en el Libro de Residentes",
+      "cap": "y que el Libro de Inspecciones lleva <b>5 anotaciones</b> como mínimo.",
+      "hold": 3.8
+    },
+    {
+      "type": "list",
+      "kick": "Los cuatro datos del Libro de Residentes o Concurrentes",
+      "items": [
+        "Datos personales",
+        "Cobertura, si corresponde",
+        "Grado de dependencia",
+        "Contacto de los responsables primarios"
+      ],
+      "hold": 2.4
+    },
+    {
+      "type": "list",
+      "kick": "Las cinco anotaciones del Libro de Inspecciones",
+      "items": [
+        "Ubicación del establecimiento",
+        "Clasificación",
+        "Nombre del titular",
+        "Número de expediente de habilitación",
+        "Número de registro en el Registro Único"
+      ],
+      "hold": 2.4
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "El Libro de Residentes se actualiza <span class=\"acc\">en cada alta, baja o modificación</span>, <span class=\"dim\">y se indica el motivo.</span>",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "html": "¿Cuántas altas, bajas y cambios hubo este año en tu residencia, <span class=\"acc\">y cuánto tiempo llevó asentar cada uno</span>?",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Cuando cada cambio se anota a mano en el libro, en el legajo y en la planilla,</span> <span class=\"acc\">el mismo dato se escribe en tres lugares</span>.",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "kick": "Gestión de residencias geriátricas, en desarrollo",
+      "html": "Estamos construyendo MUBA GCS <span class=\"acc\">junto a dueños de residencias</span>, <span class=\"dim\">y buscamos las primeras diez.</span>",
+      "hold": 3.2
+    },
+    {
+      "type": "end",
+      "s": "Comentá LIBROS y te escribimos."
+    }
+  ]
+}

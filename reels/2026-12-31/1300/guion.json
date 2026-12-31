@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-31_afiliados-de-pami-de-80-y-mas",
+  "filename": "MUBA_reel_2026-12-31_afiliados_de_pami_de_80_y_mas",
+  "angulo": "sector",
+  "theme": "oscuro",
+  "source": "Cálculo de MUBA sobre PAMI, Portal de Datos Abiertos, Caracterización de afiliados activos por edad, sexo y UGL, datos a junio de 2026 publicados en agosto de 2026, consultado el 31/12/2026.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si dirigís una residencia, este dato es sobre el padrón de PAMI. En junio de 2026 tenía 80 años o más",
+      "num": "1 de cada 5",
+      "lead": "afiliados de PAMI",
+      "cap": "que son <b>1.118.120</b> personas sobre <b>5.432.236</b> afiliados activos.",
+      "hold": 3.8
+    },
+    {
+      "type": "data",
+      "kick": "En la unidad de gestión local de PAMI de Capital Federal, la proporción era de",
+      "num": "28,0%",
+      "cap": "con <b>117.132</b> afiliados de 80 años o más sobre <b>417.797</b>.",
+      "hold": 3.8
+    },
+    {
+      "type": "data",
+      "kick": "Entre los afiliados de 80 años o más de todo el país, eran mujeres",
+      "num": "66,2%",
+      "cap": "que son <b>740.311</b> afiliadas.",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "<span class=\"dim\">En el total del padrón,</span> <span class=\"acc\">8 de cada 10 afiliados tenían 65 años o más</span>.",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "html": "¿Cuántas de las personas que viven hoy en tu residencia <span class=\"acc\">tienen 80 años o más</span>?",
+      "hold": 3.6
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a un colega del sector."
+    }
+  ]
+}
