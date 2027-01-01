@@ -1,0 +1,57 @@
+{
+  "slug": "2027-01-01_adicional-por-antiguedad",
+  "filename": "MUBA_reel_2027-01-01_adicional_por_antiguedad",
+  "angulo": "dueños",
+  "theme": "oscuro",
+  "source": "Cálculo de MUBA sobre el CCT 122/75 de Sanidad, artículo 10 (escalafón por antigüedad), y el básico de enero de 2027 de asistente geriátrica del acuerdo salarial del 15/10/2026 publicado por FATSA, consultado el 1/1/2027.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si dirigís una residencia, el convenio de Sanidad le suma al básico de cada persona de tu equipo comprendida en el convenio, por cada año cumplido en el establecimiento,",
+      "num": "2%",
+      "lead": "por año de antigüedad",
+      "cap": "que se calcula sobre el básico inicial de su categoría, <b>hasta la jubilación</b>.",
+      "hold": 3.8
+    },
+    {
+      "type": "data",
+      "kick": "Con el básico de enero de 2027 de una asistente geriátrica, cada año de antigüedad suma",
+      "num": "$24.566",
+      "cap": "por mes, sobre un básico de <b>$1.228.301,68</b>.",
+      "hold": 3.6
+    },
+    {
+      "type": "data",
+      "kick": "Con 10 años en la residencia el adicional llega al 20%, que con ese mismo básico son",
+      "num": "$245.660",
+      "cap": "por mes <b>por esa sola persona</b>.",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Quien asciende <span class=\"acc\">conserva su porcentaje</span>, <span class=\"dim\">que pasa a calcularse sobre el básico de la nueva categoría.</span>",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "html": "¿Sabés en qué mes <span class=\"acc\">cumple un año más de antigüedad</span> cada persona de tu equipo?",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Cuando las fechas de ingreso están en una planilla aparte,</span> <span class=\"acc\">cada cambio de porcentaje hay que acordarse de cargarlo a mano</span>.",
+      "hold": 3.6
+    },
+    {
+      "type": "statement",
+      "kick": "Gestión de residencias geriátricas, en desarrollo",
+      "html": "Estamos construyendo MUBA GCS <span class=\"acc\">junto a dueños de residencias</span>, <span class=\"dim\">y buscamos las primeras diez.</span>",
+      "hold": 3.2
+    },
+    {
+      "type": "end",
+      "s": "Comentá SUELDOS y te escribimos."
+    }
+  ]
+}

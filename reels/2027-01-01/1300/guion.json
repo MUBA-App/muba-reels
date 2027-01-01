@@ -1,0 +1,46 @@
+{
+  "slug": "2027-01-01_uso-de-internet-a-los-65-y-mas",
+  "filename": "MUBA_reel_2027-01-01_uso_de_internet_a_los_65_y_mas",
+  "angulo": "sector",
+  "theme": "claro",
+  "source": "Fuente: INDEC, Acceso y uso de tecnologías de la información y la comunicación, EPH, cuarto trimestre de 2024 (informe del 15/5/2025) y cuarto trimestre de 2022 (informe de mayo de 2023), 31 aglomerados urbanos, consultado el 1/1/2027.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "A fines de 2024, entre las personas de 65 años y más de los aglomerados urbanos que releva el INDEC en la Argentina, usaban internet",
+      "num": "Casi 3 de cada 4",
+      "lead": "de 65 y más usaban internet",
+      "cap": "que es el <b>74,2%</b>, según la Encuesta Permanente de Hogares.",
+      "hold": 3.8
+    },
+    {
+      "type": "data",
+      "kick": "Dos años antes, a fines de 2022, la proporción era de",
+      "num": "63,6%",
+      "cap": "de modo que subió <b>10,6 puntos</b> en dos años.",
+      "hold": 3.6
+    },
+    {
+      "type": "data",
+      "kick": "A fines de 2024 usaba teléfono celular el",
+      "num": "85,1%",
+      "cap": "de las personas de 65 años y más, frente a <b>17,8%</b> que usaba computadora.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "<span class=\"dim\">La medición abarca los 31 aglomerados urbanos que releva la Encuesta Permanente de Hogares,</span> <span class=\"acc\">y en ese grupo de edad el celular está mucho más extendido que la computadora</span>.",
+      "hold": 4.2
+    },
+    {
+      "type": "statement",
+      "html": "¿Cuántas de las personas que viven en tu residencia <span class=\"acc\">usan su propio celular para hablar con la familia</span>?",
+      "hold": 3.6
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a un colega del sector."
+    }
+  ]
+}

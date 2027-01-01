@@ -1,0 +1,44 @@
+{
+  "slug": "2027-01-01_edad-de-ingreso-en-la-ciudad",
+  "filename": "MUBA_reel_2027-01-01_edad_de_ingreso_en_la_ciudad",
+  "angulo": "familias",
+  "theme": "oscuro",
+  "source": "Fuente: Ley 5670 de la Ciudad de Buenos Aires, artículo 3, y Decreto 170/18, Anexo I, artículo 3, texto según Decreto 422/19 (Boletín Oficial de la Ciudad del 28/11/2019), texto de cedom.gob.ar consultado el 1/1/2027.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si buscás una residencia en la Ciudad de Buenos Aires, la ley porteña define a estos establecimientos como los que brindan sus servicios a personas mayores de",
+      "num": "60 años",
+      "lead": "según la ley porteña",
+      "cap": "en forma <b>permanente o transitoria</b>.",
+      "hold": 3.8
+    },
+    {
+      "type": "data",
+      "kick": "Como excepción, la reglamentación le permite al director del establecimiento admitir a personas mayores de",
+      "num": "57 años",
+      "cap": "cuando presentan <b>dependencia psíquica o física</b> y su familia o sus cuidadores no cuentan con los medios adecuados para atenderlas en el domicilio.",
+      "hold": 4.4
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Por debajo de esa edad, <span class=\"acc\">la excepción la resuelve la máxima autoridad del Ministerio de Salud porteño</span>, <span class=\"dim\">que evalúa cada caso con los criterios clínicos y los informes de la solicitud.</span>",
+      "hold": 4.2
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">En esos casos la reglamentación pide sustento en la historia clínica,</span> <span class=\"acc\">con condiciones asemejables a las de un adulto mayor</span>.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "html": "Si estás averiguando para alguien que todavía no cumplió 60, podés preguntar en la residencia <span class=\"acc\">cómo se tramita esa excepción</span>.",
+      "hold": 3.8
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a quien esté buscando una residencia."
+    }
+  ]
+}
