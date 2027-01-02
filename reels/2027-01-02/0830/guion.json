@@ -1,0 +1,62 @@
+{
+  "slug": "2027-01-02_licencias-especiales",
+  "filename": "MUBA_reel_2027-01-02_licencias_especiales",
+  "angulo": "dueños",
+  "theme": "claro",
+  "source": "Fuente: Ley 20.744 de Contrato de Trabajo, artículos 158, 159 y 160, texto actualizado publicado en argentina.gob.ar y consultado el 2/1/2027, que la Ley 27.802 no modificó. El convenio aplicable puede ampliar estos plazos.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si armás los turnos de una residencia, además de las vacaciones la Ley de Contrato de Trabajo le reconoce a cada persona del equipo",
+      "num": "5",
+      "lead": "licencias especiales pagas",
+      "cap": "por nacimiento, matrimonio, fallecimiento de un familiar directo, fallecimiento de un hermano y examen.",
+      "hold": 3.8
+    },
+    {
+      "type": "list",
+      "kick": "Los días que fija la ley como piso",
+      "items": [
+        "Nacimiento de hijo, 2 días corridos",
+        "Matrimonio, 10 días corridos",
+        "Fallecimiento de cónyuge o conviviente, hijo o padres, 3 días corridos",
+        "Fallecimiento de hermano, 1 día",
+        "Examen, 2 días corridos por examen"
+      ],
+      "hold": 2.6
+    },
+    {
+      "type": "data",
+      "kick": "Para rendir examen en la enseñanza media o universitaria, el máximo por persona es de",
+      "num": "10 días",
+      "cap": "por <b>año calendario</b>, a razón de dos días corridos por examen.",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "Cada día de licencia <span class=\"acc\">se paga como un día de vacaciones</span>, <span class=\"dim\">y en las de nacimiento y fallecimiento se computa un día hábil cuando coinciden con domingo, feriado o día no laborable.</span>",
+      "hold": 4.0
+    },
+    {
+      "type": "statement",
+      "html": "¿Quién cubre el turno cuando el aviso llega <span class=\"acc\">el mismo día</span>?",
+      "hold": 3.0
+    },
+    {
+      "type": "statement",
+      "html": "<span class=\"dim\">Cuando el reemplazo se arma con llamados y mensajes,</span> <span class=\"acc\">la cobertura depende de quién atiende primero</span>.",
+      "hold": 3.4
+    },
+    {
+      "type": "statement",
+      "kick": "Gestión de residencias geriátricas, en desarrollo",
+      "html": "MUBA GCS se está construyendo <span class=\"acc\">junto a dueños de residencias</span>, <span class=\"dim\">y estamos buscando las primeras diez.</span>",
+      "hold": 3.2
+    },
+    {
+      "type": "end",
+      "s": "Comentá TURNOS y te escribimos."
+    }
+  ]
+}

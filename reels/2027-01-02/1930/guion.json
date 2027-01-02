@@ -1,0 +1,50 @@
+{
+  "slug": "2027-01-02_inspeccion-integral-anual",
+  "filename": "MUBA_reel_2027-01-02_inspeccion_integral_anual",
+  "angulo": "familias",
+  "theme": "claro",
+  "source": "Fuente: Decreto 170/18 de la Ciudad de Buenos Aires, Anexo I, artículos 22 y 24 (Boletín Oficial de la Ciudad del 31/5/2018), reglamentario de la Ley 5670, cuyo artículo 24 según la Ley 6645 deja la frecuencia en manos de la reglamentación, texto de cedom.gob.ar consultado el 2/1/2027.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si tenés a un familiar en una residencia de la Ciudad de Buenos Aires, la reglamentación porteña pide que se haga al menos",
+      "num": "1 vez por año",
+      "lead": "una inspección integral",
+      "cap": "en <b>todos los establecimientos habilitados</b>, a cargo de varios organismos en conjunto.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "<span class=\"dim\">Además de esa inspección de rutina,</span> <span class=\"acc\">cada organismo de control puede hacer inspecciones por separado</span> <span class=\"dim\">y los seguimientos que correspondan.</span>",
+      "hold": 3.8
+    },
+    {
+      "type": "data",
+      "kick": "El protocolo con el que esos organismos actúan en conjunto se apoya, según la reglamentación, en",
+      "num": "8",
+      "cap": "principios, y varios tienen que ver con <b>quienes viven en la residencia</b>.",
+      "hold": 3.2
+    },
+    {
+      "type": "list",
+      "kick": "Entre esos principios figuran",
+      "items": [
+        "Que sigan las prestaciones y las visitas durante la inspección",
+        "El respeto del descanso, salvo necesidad estricta del control",
+        "La protección de la intimidad y de los datos personales",
+        "El consentimiento informado de cada residente al hablar con los inspectores"
+      ],
+      "hold": 2.8
+    },
+    {
+      "type": "statement",
+      "html": "Si llegás de visita y hay una inspección en curso, <span class=\"acc\">uno de los principios del protocolo es que las visitas sigan</span>.",
+      "hold": 3.6
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a quien tenga a un familiar en una residencia."
+    }
+  ]
+}

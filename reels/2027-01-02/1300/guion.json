@@ -1,0 +1,46 @@
+{
+  "slug": "2027-01-02_mayores-por-comuna",
+  "filename": "MUBA_reel_2027-01-02_mayores_por_comuna",
+  "angulo": "sector",
+  "theme": "oscuro",
+  "source": "Fuente: INDEC, Censo Nacional de Población, Hogares y Viviendas 2022, resultados definitivos, Ciudad Autónoma de Buenos Aires, cuadro 7.1 (noviembre de 2023), que en 2022 corresponde a la población en viviendas particulares, consultado el 2/1/2027.",
+  "slides": [
+    {
+      "type": "data",
+      "kick": "Si tenés una residencia en la Ciudad de Buenos Aires, según el Censo 2022, en la Comuna 2, que es Recoleta, el",
+      "num": "20,3%",
+      "lead": "tiene 65 años o más",
+      "cap": "que es <b>1 de cada 5 personas</b> y el porcentaje más alto de las 15 comunas.",
+      "hold": 3.8
+    },
+    {
+      "type": "data",
+      "kick": "Muy cerca queda la Comuna 13, que reúne a Belgrano, Núñez y Colegiales, con",
+      "num": "20,2%",
+      "cap": "y después la Comuna 6, que es Caballito, con <b>19,8%</b>.",
+      "hold": 3.6
+    },
+    {
+      "type": "data",
+      "kick": "En el otro extremo, en la Comuna 8, que reúne a Villa Lugano, Villa Soldati y Villa Riachuelo, tiene 65 años o más el",
+      "num": "11,1%",
+      "cap": "frente a <b>17,3%</b> en el total de la Ciudad.",
+      "hold": 3.8
+    },
+    {
+      "type": "statement",
+      "src": true,
+      "html": "<span class=\"dim\">Entre 2010 y 2022, la comuna donde más creció esa proporción fue la 7, que reúne a Flores y Parque Chacabuco,</span> <span class=\"acc\">de 15,7% a 17,8%</span>.",
+      "hold": 4.2
+    },
+    {
+      "type": "statement",
+      "html": "¿En qué comuna vive la mayoría de las familias que <span class=\"acc\">consultan por tu residencia</span>?",
+      "hold": 3.4
+    },
+    {
+      "type": "end",
+      "s": "Mandáselo a un colega del sector."
+    }
+  ]
+}
